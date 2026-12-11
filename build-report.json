@@ -1,0 +1,57 @@
+{
+  "font_name": "Funoon Recovery Beta 09 Regular",
+  "ps_name": "FunoonRecoveryBeta09-Regular",
+  "glyph_count_otf": 1823,
+  "glyph_count_ttf": 1823,
+  "injected_cff_outlines": [
+    {
+      "gid": 370,
+      "glyph": "glyph00370",
+      "pua": "U+E172",
+      "adv": 2009,
+      "source": "Silsilat-24.pdf p.28 CFF cid00370"
+    },
+    {
+      "gid": 1455,
+      "glyph": "glyph01455",
+      "pua": "U+E5AF",
+      "adv": 1008,
+      "source": "Silsilat-23.pdf p.37 CFF cid01455"
+    }
+  ],
+  "rule_counts": {
+    "recovered_outline": 2,
+    "recovered_pdf_ligature": 41,
+    "reconstructed_contextual_alternate": 12,
+    "recovered_swash_ligature": 20,
+    "recovered_swash": 51
+  },
+  "benchmarks": {
+    "beta06_ttf": {
+      "exact": 148724,
+      "total": 189889,
+      "pct": 78.3215,
+      "notdef_words": 29
+    },
+    "beta07_otf": {
+      "exact": 146907,
+      "total": 189889,
+      "pct": 77.3647,
+      "notdef_words": 29
+    },
+    "beta09_ttf": {
+      "exact": 159122,
+      "total": 189889,
+      "pct": 83.7974,
+      "notdef_words": 29
+    },
+    "beta09_otf": {
+      "exact": 159122,
+      "total": 189889,
+      "pct": 83.7974,
+      "notdef_words": 29
+    }
+  },
+  "test04_changed_regressions": [],
+  "test04_additional_ligature_fixes": 26
+}
