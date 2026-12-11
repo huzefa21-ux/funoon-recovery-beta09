@@ -1,0 +1,5702 @@
+{
+ "file": "FunoonRecoveryBeta09-Regular.otf",
+ "numGlyphs": 1823,
+ "tables": [
+  "CFF ",
+  "GDEF",
+  "GPOS",
+  "GSUB",
+  "GlyphOrder",
+  "OS/2",
+  "cmap",
+  "head",
+  "hhea",
+  "hmtx",
+  "maxp",
+  "name",
+  "post"
+ ],
+ "empty_outline_nonzero_width": [
+  {
+   "gid": 13,
+   "name": "glyph00013",
+   "width": 266
+  },
+  {
+   "gid": 14,
+   "name": "glyph00014",
+   "width": 377
+  },
+  {
+   "gid": 38,
+   "name": "glyph00038",
+   "width": 231
+  },
+  {
+   "gid": 47,
+   "name": "glyph00047",
+   "width": 271
+  },
+  {
+   "gid": 54,
+   "name": "glyph00054",
+   "width": 479
+  },
+  {
+   "gid": 55,
+   "name": "glyph00055",
+   "width": 476
+  },
+  {
+   "gid": 56,
+   "name": "glyph00056",
+   "width": 482
+  },
+  {
+   "gid": 62,
+   "name": "glyph00062",
+   "width": 212
+  },
+  {
+   "gid": 65,
+   "name": "glyph00065",
+   "width": 212
+  },
+  {
+   "gid": 75,
+   "name": "glyph00075",
+   "width": 480
+  },
+  {
+   "gid": 85,
+   "name": "glyph00085",
+   "width": 455
+  },
+  {
+   "gid": 96,
+   "name": "glyph00096",
+   "width": 916
+  },
+  {
+   "gid": 99,
+   "name": "glyph00099",
+   "width": 97
+  },
+  {
+   "gid": 121,
+   "name": "glyph00121",
+   "width": 1078
+  },
+  {
+   "gid": 134,
+   "name": "glyph00134",
+   "width": 852
+  },
+  {
+   "gid": 135,
+   "name": "glyph00135",
+   "width": 852
+  },
+  {
+   "gid": 136,
+   "name": "glyph00136",
+   "width": 852
+  },
+  {
+   "gid": 193,
+   "name": "glyph00193",
+   "width": 899
+  },
+  {
+   "gid": 200,
+   "name": "glyph00200",
+   "width": 582
+  },
+  {
+   "gid": 208,
+   "name": "glyph00208",
+   "width": 711
+  },
+  {
+   "gid": 209,
+   "name": "glyph00209",
+   "width": 1028
+  },
+  {
+   "gid": 225,
+   "name": "glyph00225",
+   "width": 1024
+  },
+  {
+   "gid": 239,
+   "name": "glyph00239",
+   "width": 956
+  },
+  {
+   "gid": 242,
+   "name": "glyph00242",
+   "width": 1114
+  },
+  {
+   "gid": 243,
+   "name": "glyph00243",
+   "width": 1099
+  },
+  {
+   "gid": 246,
+   "name": "glyph00246",
+   "width": 1114
+  },
+  {
+   "gid": 247,
+   "name": "glyph00247",
+   "width": 1114
+  },
+  {
+   "gid": 248,
+   "name": "glyph00248",
+   "width": 1114
+  },
+  {
+   "gid": 250,
+   "name": "glyph00250",
+   "width": 1114
+  },
+  {
+   "gid": 252,
+   "name": "glyph00252",
+   "width": 1114
+  },
+  {
+   "gid": 259,
+   "name": "glyph00259",
+   "width": 1106
+  },
+  {
+   "gid": 260,
+   "name": "glyph00260",
+   "width": 1106
+  },
+  {
+   "gid": 262,
+   "name": "glyph00262",
+   "width": 1106
+  },
+  {
+   "gid": 263,
+   "name": "glyph00263",
+   "width": 1114
+  },
+  {
+   "gid": 264,
+   "name": "glyph00264",
+   "width": 1114
+  },
+  {
+   "gid": 265,
+   "name": "glyph00265",
+   "width": 1106
+  },
+  {
+   "gid": 266,
+   "name": "glyph00266",
+   "width": 1114
+  },
+  {
+   "gid": 267,
+   "name": "glyph00267",
+   "width": 1114
+  },
+  {
+   "gid": 269,
+   "name": "glyph00269",
+   "width": 1730
+  },
+  {
+   "gid": 274,
+   "name": "glyph00274",
+   "width": 1730
+  },
+  {
+   "gid": 275,
+   "name": "glyph00275",
+   "width": 1730
+  },
+  {
+   "gid": 277,
+   "name": "glyph00277",
+   "width": 1730
+  },
+  {
+   "gid": 278,
+   "name": "glyph00278",
+   "width": 1730
+  },
+  {
+   "gid": 281,
+   "name": "glyph00281",
+   "width": 1864
+  },
+  {
+   "gid": 283,
+   "name": "glyph00283",
+   "width": 1864
+  },
+  {
+   "gid": 284,
+   "name": "glyph00284",
+   "width": 1864
+  },
+  {
+   "gid": 287,
+   "name": "glyph00287",
+   "width": 1853
+  },
+  {
+   "gid": 290,
+   "name": "glyph00290",
+   "width": 1853
+  },
+  {
+   "gid": 293,
+   "name": "glyph00293",
+   "width": 1753
+  },
+  {
+   "gid": 295,
+   "name": "glyph00295",
+   "width": 1753
+  },
+  {
+   "gid": 296,
+   "name": "glyph00296",
+   "width": 1753
+  },
+  {
+   "gid": 297,
+   "name": "glyph00297",
+   "width": 1753
+  },
+  {
+   "gid": 299,
+   "name": "glyph00299",
+   "width": 1446
+  },
+  {
+   "gid": 302,
+   "name": "glyph00302",
+   "width": 1446
+  },
+  {
+   "gid": 312,
+   "name": "glyph00312",
+   "width": 1156
+  },
+  {
+   "gid": 314,
+   "name": "glyph00314",
+   "width": 1156
+  },
+  {
+   "gid": 315,
+   "name": "glyph00315",
+   "width": 1156
+  },
+  {
+   "gid": 325,
+   "name": "glyph00325",
+   "width": 1473
+  },
+  {
+   "gid": 328,
+   "name": "glyph00328",
+   "width": 1318
+  },
+  {
+   "gid": 332,
+   "name": "glyph00332",
+   "width": 1318
+  },
+  {
+   "gid": 333,
+   "name": "glyph00333",
+   "width": 1318
+  },
+  {
+   "gid": 334,
+   "name": "glyph00334",
+   "width": 1318
+  },
+  {
+   "gid": 336,
+   "name": "glyph00336",
+   "width": 1318
+  },
+  {
+   "gid": 337,
+   "name": "glyph00337",
+   "width": 1318
+  },
+  {
+   "gid": 340,
+   "name": "glyph00340",
+   "width": 1318
+  },
+  {
+   "gid": 341,
+   "name": "glyph00341",
+   "width": 1318
+  },
+  {
+   "gid": 342,
+   "name": "glyph00342",
+   "width": 1318
+  },
+  {
+   "gid": 343,
+   "name": "glyph00343",
+   "width": 1318
+  },
+  {
+   "gid": 344,
+   "name": "glyph00344",
+   "width": 1318
+  },
+  {
+   "gid": 345,
+   "name": "glyph00345",
+   "width": 1318
+  },
+  {
+   "gid": 350,
+   "name": "glyph00350",
+   "width": 1318
+  },
+  {
+   "gid": 355,
+   "name": "glyph00355",
+   "width": 1762
+  },
+  {
+   "gid": 357,
+   "name": "glyph00357",
+   "width": 1762
+  },
+  {
+   "gid": 360,
+   "name": "glyph00360",
+   "width": 1762
+  },
+  {
+   "gid": 361,
+   "name": "glyph00361",
+   "width": 1762
+  },
+  {
+   "gid": 363,
+   "name": "glyph00363",
+   "width": 1762
+  },
+  {
+   "gid": 364,
+   "name": "glyph00364",
+   "width": 1762
+  },
+  {
+   "gid": 367,
+   "name": "glyph00367",
+   "width": 2009
+  },
+  {
+   "gid": 373,
+   "name": "glyph00373",
+   "width": 2024
+  },
+  {
+   "gid": 376,
+   "name": "glyph00376",
+   "width": 2024
+  },
+  {
+   "gid": 382,
+   "name": "glyph00382",
+   "width": 1834
+  },
+  {
+   "gid": 385,
+   "name": "glyph00385",
+   "width": 1566
+  },
+  {
+   "gid": 388,
+   "name": "glyph00388",
+   "width": 1566
+  },
+  {
+   "gid": 394,
+   "name": "glyph00394",
+   "width": 1551
+  },
+  {
+   "gid": 398,
+   "name": "glyph00398",
+   "width": 1534
+  },
+  {
+   "gid": 400,
+   "name": "glyph00400",
+   "width": 1534
+  },
+  {
+   "gid": 401,
+   "name": "glyph00401",
+   "width": 1534
+  },
+  {
+   "gid": 404,
+   "name": "glyph00404",
+   "width": 1332
+  },
+  {
+   "gid": 407,
+   "name": "glyph00407",
+   "width": 1510
+  },
+  {
+   "gid": 410,
+   "name": "glyph00410",
+   "width": 1732
+  },
+  {
+   "gid": 418,
+   "name": "glyph00418",
+   "width": 897
+  },
+  {
+   "gid": 421,
+   "name": "glyph00421",
+   "width": 898
+  },
+  {
+   "gid": 422,
+   "name": "glyph00422",
+   "width": 898
+  },
+  {
+   "gid": 426,
+   "name": "glyph00426",
+   "width": 898
+  },
+  {
+   "gid": 427,
+   "name": "glyph00427",
+   "width": 896
+  },
+  {
+   "gid": 428,
+   "name": "glyph00428",
+   "width": 897
+  },
+  {
+   "gid": 430,
+   "name": "glyph00430",
+   "width": 898
+  },
+  {
+   "gid": 431,
+   "name": "glyph00431",
+   "width": 898
+  },
+  {
+   "gid": 433,
+   "name": "glyph00433",
+   "width": 897
+  },
+  {
+   "gid": 434,
+   "name": "glyph00434",
+   "width": 897
+  },
+  {
+   "gid": 435,
+   "name": "glyph00435",
+   "width": 897
+  },
+  {
+   "gid": 438,
+   "name": "glyph00438",
+   "width": 897
+  },
+  {
+   "gid": 439,
+   "name": "glyph00439",
+   "width": 1377
+  },
+  {
+   "gid": 446,
+   "name": "glyph00446",
+   "width": 1377
+  },
+  {
+   "gid": 449,
+   "name": "glyph00449",
+   "width": 1377
+  },
+  {
+   "gid": 451,
+   "name": "glyph00451",
+   "width": 1377
+  },
+  {
+   "gid": 452,
+   "name": "glyph00452",
+   "width": 1377
+  },
+  {
+   "gid": 453,
+   "name": "glyph00453",
+   "width": 1377
+  },
+  {
+   "gid": 454,
+   "name": "glyph00454",
+   "width": 1377
+  },
+  {
+   "gid": 455,
+   "name": "glyph00455",
+   "width": 1377
+  },
+  {
+   "gid": 456,
+   "name": "glyph00456",
+   "width": 1377
+  },
+  {
+   "gid": 461,
+   "name": "glyph00461",
+   "width": 1501
+  },
+  {
+   "gid": 462,
+   "name": "glyph00462",
+   "width": 1501
+  },
+  {
+   "gid": 464,
+   "name": "glyph00464",
+   "width": 1375
+  },
+  {
+   "gid": 465,
+   "name": "glyph00465",
+   "width": 1375
+  },
+  {
+   "gid": 467,
+   "name": "glyph00467",
+   "width": 1501
+  },
+  {
+   "gid": 468,
+   "name": "glyph00468",
+   "width": 1501
+  },
+  {
+   "gid": 470,
+   "name": "glyph00470",
+   "width": 1494
+  },
+  {
+   "gid": 471,
+   "name": "glyph00471",
+   "width": 1494
+  },
+  {
+   "gid": 473,
+   "name": "glyph00473",
+   "width": 1528
+  },
+  {
+   "gid": 474,
+   "name": "glyph00474",
+   "width": 1528
+  },
+  {
+   "gid": 476,
+   "name": "glyph00476",
+   "width": 1494
+  },
+  {
+   "gid": 477,
+   "name": "glyph00477",
+   "width": 1494
+  },
+  {
+   "gid": 479,
+   "name": "glyph00479",
+   "width": 1528
+  },
+  {
+   "gid": 480,
+   "name": "glyph00480",
+   "width": 1528
+  },
+  {
+   "gid": 487,
+   "name": "glyph00487",
+   "width": 958
+  },
+  {
+   "gid": 488,
+   "name": "glyph00488",
+   "width": 958
+  },
+  {
+   "gid": 490,
+   "name": "glyph00490",
+   "width": 958
+  },
+  {
+   "gid": 496,
+   "name": "glyph00496",
+   "width": 958
+  },
+  {
+   "gid": 497,
+   "name": "glyph00497",
+   "width": 958
+  },
+  {
+   "gid": 512,
+   "name": "glyph00512",
+   "width": 2060
+  },
+  {
+   "gid": 520,
+   "name": "glyph00520",
+   "width": 832
+  },
+  {
+   "gid": 524,
+   "name": "glyph00524",
+   "width": 1353
+  },
+  {
+   "gid": 533,
+   "name": "glyph00533",
+   "width": 1231
+  },
+  {
+   "gid": 538,
+   "name": "glyph00538",
+   "width": 873
+  },
+  {
+   "gid": 550,
+   "name": "glyph00550",
+   "width": 933
+  },
+  {
+   "gid": 551,
+   "name": "glyph00551",
+   "width": 933
+  },
+  {
+   "gid": 552,
+   "name": "glyph00552",
+   "width": 930
+  },
+  {
+   "gid": 556,
+   "name": "glyph00556",
+   "width": 1423
+  },
+  {
+   "gid": 557,
+   "name": "glyph00557",
+   "width": 1423
+  },
+  {
+   "gid": 568,
+   "name": "glyph00568",
+   "width": 1325
+  },
+  {
+   "gid": 569,
+   "name": "glyph00569",
+   "width": 1325
+  },
+  {
+   "gid": 574,
+   "name": "glyph00574",
+   "width": 727
+  },
+  {
+   "gid": 577,
+   "name": "glyph00577",
+   "width": 727
+  },
+  {
+   "gid": 578,
+   "name": "glyph00578",
+   "width": 727
+  },
+  {
+   "gid": 587,
+   "name": "glyph00587",
+   "width": 1555
+  },
+  {
+   "gid": 592,
+   "name": "glyph00592",
+   "width": 792
+  },
+  {
+   "gid": 595,
+   "name": "glyph00595",
+   "width": 746
+  },
+  {
+   "gid": 597,
+   "name": "glyph00597",
+   "width": 1015
+  },
+  {
+   "gid": 606,
+   "name": "glyph00606",
+   "width": 663
+  },
+  {
+   "gid": 628,
+   "name": "glyph00628",
+   "width": 1071
+  },
+  {
+   "gid": 630,
+   "name": "glyph00630",
+   "width": 898
+  },
+  {
+   "gid": 632,
+   "name": "glyph00632",
+   "width": 898
+  },
+  {
+   "gid": 635,
+   "name": "glyph00635",
+   "width": 898
+  },
+  {
+   "gid": 636,
+   "name": "glyph00636",
+   "width": 898
+  },
+  {
+   "gid": 639,
+   "name": "glyph00639",
+   "width": 1497
+  },
+  {
+   "gid": 646,
+   "name": "glyph00646",
+   "width": 1045
+  },
+  {
+   "gid": 649,
+   "name": "glyph00649",
+   "width": 1127
+  },
+  {
+   "gid": 657,
+   "name": "glyph00657",
+   "width": 944
+  },
+  {
+   "gid": 658,
+   "name": "glyph00658",
+   "width": 944
+  },
+  {
+   "gid": 659,
+   "name": "glyph00659",
+   "width": 944
+  },
+  {
+   "gid": 660,
+   "name": "glyph00660",
+   "width": 944
+  },
+  {
+   "gid": 661,
+   "name": "glyph00661",
+   "width": 944
+  },
+  {
+   "gid": 664,
+   "name": "glyph00664",
+   "width": 944
+  },
+  {
+   "gid": 665,
+   "name": "glyph00665",
+   "width": 944
+  },
+  {
+   "gid": 666,
+   "name": "glyph00666",
+   "width": 944
+  },
+  {
+   "gid": 667,
+   "name": "glyph00667",
+   "width": 944
+  },
+  {
+   "gid": 668,
+   "name": "glyph00668",
+   "width": 944
+  },
+  {
+   "gid": 670,
+   "name": "glyph00670",
+   "width": 944
+  },
+  {
+   "gid": 671,
+   "name": "glyph00671",
+   "width": 944
+  },
+  {
+   "gid": 673,
+   "name": "glyph00673",
+   "width": 944
+  },
+  {
+   "gid": 674,
+   "name": "glyph00674",
+   "width": 944
+  },
+  {
+   "gid": 675,
+   "name": "glyph00675",
+   "width": 944
+  },
+  {
+   "gid": 676,
+   "name": "glyph00676",
+   "width": 944
+  },
+  {
+   "gid": 677,
+   "name": "glyph00677",
+   "width": 944
+  },
+  {
+   "gid": 678,
+   "name": "glyph00678",
+   "width": 944
+  },
+  {
+   "gid": 679,
+   "name": "glyph00679",
+   "width": 944
+  },
+  {
+   "gid": 680,
+   "name": "glyph00680",
+   "width": 944
+  },
+  {
+   "gid": 681,
+   "name": "glyph00681",
+   "width": 944
+  },
+  {
+   "gid": 682,
+   "name": "glyph00682",
+   "width": 944
+  },
+  {
+   "gid": 683,
+   "name": "glyph00683",
+   "width": 944
+  },
+  {
+   "gid": 684,
+   "name": "glyph00684",
+   "width": 944
+  },
+  {
+   "gid": 685,
+   "name": "glyph00685",
+   "width": 944
+  },
+  {
+   "gid": 686,
+   "name": "glyph00686",
+   "width": 944
+  },
+  {
+   "gid": 690,
+   "name": "glyph00690",
+   "width": 1121
+  },
+  {
+   "gid": 691,
+   "name": "glyph00691",
+   "width": 1121
+  },
+  {
+   "gid": 692,
+   "name": "glyph00692",
+   "width": 1121
+  },
+  {
+   "gid": 693,
+   "name": "glyph00693",
+   "width": 1121
+  },
+  {
+   "gid": 694,
+   "name": "glyph00694",
+   "width": 1121
+  },
+  {
+   "gid": 695,
+   "name": "glyph00695",
+   "width": 1121
+  },
+  {
+   "gid": 696,
+   "name": "glyph00696",
+   "width": 1121
+  },
+  {
+   "gid": 697,
+   "name": "glyph00697",
+   "width": 1121
+  },
+  {
+   "gid": 698,
+   "name": "glyph00698",
+   "width": 1121
+  },
+  {
+   "gid": 699,
+   "name": "glyph00699",
+   "width": 1121
+  },
+  {
+   "gid": 700,
+   "name": "glyph00700",
+   "width": 1121
+  },
+  {
+   "gid": 701,
+   "name": "glyph00701",
+   "width": 1121
+  },
+  {
+   "gid": 702,
+   "name": "glyph00702",
+   "width": 1121
+  },
+  {
+   "gid": 703,
+   "name": "glyph00703",
+   "width": 1121
+  },
+  {
+   "gid": 705,
+   "name": "glyph00705",
+   "width": 984
+  },
+  {
+   "gid": 706,
+   "name": "glyph00706",
+   "width": 984
+  },
+  {
+   "gid": 707,
+   "name": "glyph00707",
+   "width": 984
+  },
+  {
+   "gid": 708,
+   "name": "glyph00708",
+   "width": 984
+  },
+  {
+   "gid": 709,
+   "name": "glyph00709",
+   "width": 984
+  },
+  {
+   "gid": 710,
+   "name": "glyph00710",
+   "width": 984
+  },
+  {
+   "gid": 711,
+   "name": "glyph00711",
+   "width": 984
+  },
+  {
+   "gid": 712,
+   "name": "glyph00712",
+   "width": 984
+  },
+  {
+   "gid": 713,
+   "name": "glyph00713",
+   "width": 984
+  },
+  {
+   "gid": 716,
+   "name": "glyph00716",
+   "width": 1024
+  },
+  {
+   "gid": 717,
+   "name": "glyph00717",
+   "width": 1024
+  },
+  {
+   "gid": 720,
+   "name": "glyph00720",
+   "width": 960
+  },
+  {
+   "gid": 722,
+   "name": "glyph00722",
+   "width": 908
+  },
+  {
+   "gid": 723,
+   "name": "glyph00723",
+   "width": 908
+  },
+  {
+   "gid": 724,
+   "name": "glyph00724",
+   "width": 908
+  },
+  {
+   "gid": 725,
+   "name": "glyph00725",
+   "width": 908
+  },
+  {
+   "gid": 726,
+   "name": "glyph00726",
+   "width": 1024
+  },
+  {
+   "gid": 727,
+   "name": "glyph00727",
+   "width": 1024
+  },
+  {
+   "gid": 728,
+   "name": "glyph00728",
+   "width": 1024
+  },
+  {
+   "gid": 729,
+   "name": "glyph00729",
+   "width": 1024
+  },
+  {
+   "gid": 735,
+   "name": "glyph00735",
+   "width": 806
+  },
+  {
+   "gid": 736,
+   "name": "glyph00736",
+   "width": 806
+  },
+  {
+   "gid": 737,
+   "name": "glyph00737",
+   "width": 806
+  },
+  {
+   "gid": 739,
+   "name": "glyph00739",
+   "width": 806
+  },
+  {
+   "gid": 744,
+   "name": "glyph00744",
+   "width": 806
+  },
+  {
+   "gid": 746,
+   "name": "glyph00746",
+   "width": 806
+  },
+  {
+   "gid": 748,
+   "name": "glyph00748",
+   "width": 806
+  },
+  {
+   "gid": 749,
+   "name": "glyph00749",
+   "width": 806
+  },
+  {
+   "gid": 753,
+   "name": "glyph00753",
+   "width": 806
+  },
+  {
+   "gid": 755,
+   "name": "glyph00755",
+   "width": 806
+  },
+  {
+   "gid": 757,
+   "name": "glyph00757",
+   "width": 806
+  },
+  {
+   "gid": 758,
+   "name": "glyph00758",
+   "width": 806
+  },
+  {
+   "gid": 761,
+   "name": "glyph00761",
+   "width": 806
+  },
+  {
+   "gid": 762,
+   "name": "glyph00762",
+   "width": 806
+  },
+  {
+   "gid": 764,
+   "name": "glyph00764",
+   "width": 806
+  },
+  {
+   "gid": 768,
+   "name": "glyph00768",
+   "width": 1118
+  },
+  {
+   "gid": 769,
+   "name": "glyph00769",
+   "width": 1118
+  },
+  {
+   "gid": 771,
+   "name": "glyph00771",
+   "width": 1118
+  },
+  {
+   "gid": 772,
+   "name": "glyph00772",
+   "width": 1118
+  },
+  {
+   "gid": 773,
+   "name": "glyph00773",
+   "width": 1118
+  },
+  {
+   "gid": 774,
+   "name": "glyph00774",
+   "width": 1118
+  },
+  {
+   "gid": 775,
+   "name": "glyph00775",
+   "width": 1118
+  },
+  {
+   "gid": 776,
+   "name": "glyph00776",
+   "width": 1118
+  },
+  {
+   "gid": 777,
+   "name": "glyph00777",
+   "width": 1118
+  },
+  {
+   "gid": 778,
+   "name": "glyph00778",
+   "width": 1118
+  },
+  {
+   "gid": 779,
+   "name": "glyph00779",
+   "width": 1118
+  },
+  {
+   "gid": 780,
+   "name": "glyph00780",
+   "width": 1118
+  },
+  {
+   "gid": 781,
+   "name": "glyph00781",
+   "width": 1118
+  },
+  {
+   "gid": 789,
+   "name": "glyph00789",
+   "width": 1210
+  },
+  {
+   "gid": 791,
+   "name": "glyph00791",
+   "width": 1315
+  },
+  {
+   "gid": 793,
+   "name": "glyph00793",
+   "width": 1315
+  },
+  {
+   "gid": 795,
+   "name": "glyph00795",
+   "width": 1315
+  },
+  {
+   "gid": 796,
+   "name": "glyph00796",
+   "width": 1315
+  },
+  {
+   "gid": 797,
+   "name": "glyph00797",
+   "width": 1315
+  },
+  {
+   "gid": 798,
+   "name": "glyph00798",
+   "width": 1024
+  },
+  {
+   "gid": 799,
+   "name": "glyph00799",
+   "width": 1024
+  },
+  {
+   "gid": 800,
+   "name": "glyph00800",
+   "width": 1024
+  },
+  {
+   "gid": 801,
+   "name": "glyph00801",
+   "width": 1024
+  },
+  {
+   "gid": 802,
+   "name": "glyph00802",
+   "width": 1024
+  },
+  {
+   "gid": 803,
+   "name": "glyph00803",
+   "width": 1024
+  },
+  {
+   "gid": 804,
+   "name": "glyph00804",
+   "width": 1024
+  },
+  {
+   "gid": 805,
+   "name": "glyph00805",
+   "width": 1024
+  },
+  {
+   "gid": 808,
+   "name": "glyph00808",
+   "width": 1004
+  },
+  {
+   "gid": 809,
+   "name": "glyph00809",
+   "width": 1004
+  },
+  {
+   "gid": 810,
+   "name": "glyph00810",
+   "width": 1004
+  },
+  {
+   "gid": 811,
+   "name": "glyph00811",
+   "width": 1004
+  },
+  {
+   "gid": 812,
+   "name": "glyph00812",
+   "width": 1004
+  },
+  {
+   "gid": 813,
+   "name": "glyph00813",
+   "width": 1004
+  },
+  {
+   "gid": 818,
+   "name": "glyph00818",
+   "width": 896
+  },
+  {
+   "gid": 820,
+   "name": "glyph00820",
+   "width": 896
+  },
+  {
+   "gid": 821,
+   "name": "glyph00821",
+   "width": 1024
+  },
+  {
+   "gid": 822,
+   "name": "glyph00822",
+   "width": 896
+  },
+  {
+   "gid": 827,
+   "name": "glyph00827",
+   "width": 817
+  },
+  {
+   "gid": 829,
+   "name": "glyph00829",
+   "width": 817
+  },
+  {
+   "gid": 830,
+   "name": "glyph00830",
+   "width": 817
+  },
+  {
+   "gid": 834,
+   "name": "glyph00834",
+   "width": 819
+  },
+  {
+   "gid": 838,
+   "name": "glyph00838",
+   "width": 914
+  },
+  {
+   "gid": 841,
+   "name": "glyph00841",
+   "width": 899
+  },
+  {
+   "gid": 842,
+   "name": "glyph00842",
+   "width": 899
+  },
+  {
+   "gid": 844,
+   "name": "glyph00844",
+   "width": 876
+  },
+  {
+   "gid": 848,
+   "name": "glyph00848",
+   "width": 876
+  },
+  {
+   "gid": 849,
+   "name": "glyph00849",
+   "width": 876
+  },
+  {
+   "gid": 850,
+   "name": "glyph00850",
+   "width": 876
+  },
+  {
+   "gid": 852,
+   "name": "glyph00852",
+   "width": 876
+  },
+  {
+   "gid": 853,
+   "name": "glyph00853",
+   "width": 876
+  },
+  {
+   "gid": 855,
+   "name": "glyph00855",
+   "width": 876
+  },
+  {
+   "gid": 857,
+   "name": "glyph00857",
+   "width": 876
+  },
+  {
+   "gid": 858,
+   "name": "glyph00858",
+   "width": 876
+  },
+  {
+   "gid": 859,
+   "name": "glyph00859",
+   "width": 876
+  },
+  {
+   "gid": 860,
+   "name": "glyph00860",
+   "width": 876
+  },
+  {
+   "gid": 862,
+   "name": "glyph00862",
+   "width": 1412
+  },
+  {
+   "gid": 863,
+   "name": "glyph00863",
+   "width": 1412
+  },
+  {
+   "gid": 864,
+   "name": "glyph00864",
+   "width": 1412
+  },
+  {
+   "gid": 866,
+   "name": "glyph00866",
+   "width": 1412
+  },
+  {
+   "gid": 867,
+   "name": "glyph00867",
+   "width": 1412
+  },
+  {
+   "gid": 868,
+   "name": "glyph00868",
+   "width": 1412
+  },
+  {
+   "gid": 870,
+   "name": "glyph00870",
+   "width": 1534
+  },
+  {
+   "gid": 871,
+   "name": "glyph00871",
+   "width": 1534
+  },
+  {
+   "gid": 872,
+   "name": "glyph00872",
+   "width": 1534
+  },
+  {
+   "gid": 874,
+   "name": "glyph00874",
+   "width": 1534
+  },
+  {
+   "gid": 875,
+   "name": "glyph00875",
+   "width": 1534
+  },
+  {
+   "gid": 876,
+   "name": "glyph00876",
+   "width": 1534
+  },
+  {
+   "gid": 877,
+   "name": "glyph00877",
+   "width": 1220
+  },
+  {
+   "gid": 878,
+   "name": "glyph00878",
+   "width": 1220
+  },
+  {
+   "gid": 879,
+   "name": "glyph00879",
+   "width": 1220
+  },
+  {
+   "gid": 880,
+   "name": "glyph00880",
+   "width": 1220
+  },
+  {
+   "gid": 881,
+   "name": "glyph00881",
+   "width": 1220
+  },
+  {
+   "gid": 882,
+   "name": "glyph00882",
+   "width": 1220
+  },
+  {
+   "gid": 883,
+   "name": "glyph00883",
+   "width": 1220
+  },
+  {
+   "gid": 884,
+   "name": "glyph00884",
+   "width": 1220
+  },
+  {
+   "gid": 887,
+   "name": "glyph00887",
+   "width": 1024
+  },
+  {
+   "gid": 888,
+   "name": "glyph00888",
+   "width": 1024
+  },
+  {
+   "gid": 889,
+   "name": "glyph00889",
+   "width": 1024
+  },
+  {
+   "gid": 890,
+   "name": "glyph00890",
+   "width": 1024
+  },
+  {
+   "gid": 891,
+   "name": "glyph00891",
+   "width": 1024
+  },
+  {
+   "gid": 892,
+   "name": "glyph00892",
+   "width": 1024
+  },
+  {
+   "gid": 904,
+   "name": "glyph00904",
+   "width": 1297
+  },
+  {
+   "gid": 905,
+   "name": "glyph00905",
+   "width": 1297
+  },
+  {
+   "gid": 908,
+   "name": "glyph00908",
+   "width": 1316
+  },
+  {
+   "gid": 912,
+   "name": "glyph00912",
+   "width": 1316
+  },
+  {
+   "gid": 913,
+   "name": "glyph00913",
+   "width": 1316
+  },
+  {
+   "gid": 914,
+   "name": "glyph00914",
+   "width": 1316
+  },
+  {
+   "gid": 918,
+   "name": "glyph00918",
+   "width": 1793
+  },
+  {
+   "gid": 921,
+   "name": "glyph00921",
+   "width": 1875
+  },
+  {
+   "gid": 923,
+   "name": "glyph00923",
+   "width": 1793
+  },
+  {
+   "gid": 930,
+   "name": "glyph00930",
+   "width": 1956
+  },
+  {
+   "gid": 931,
+   "name": "glyph00931",
+   "width": 1956
+  },
+  {
+   "gid": 935,
+   "name": "glyph00935",
+   "width": 1678
+  },
+  {
+   "gid": 937,
+   "name": "glyph00937",
+   "width": 1592
+  },
+  {
+   "gid": 943,
+   "name": "glyph00943",
+   "width": 1817
+  },
+  {
+   "gid": 947,
+   "name": "glyph00947",
+   "width": 1622
+  },
+  {
+   "gid": 951,
+   "name": "glyph00951",
+   "width": 1786
+  },
+  {
+   "gid": 952,
+   "name": "glyph00952",
+   "width": 1786
+  },
+  {
+   "gid": 954,
+   "name": "glyph00954",
+   "width": 1786
+  },
+  {
+   "gid": 955,
+   "name": "glyph00955",
+   "width": 1786
+  },
+  {
+   "gid": 956,
+   "name": "glyph00956",
+   "width": 1786
+  },
+  {
+   "gid": 957,
+   "name": "glyph00957",
+   "width": 1786
+  },
+  {
+   "gid": 959,
+   "name": "glyph00959",
+   "width": 1786
+  },
+  {
+   "gid": 960,
+   "name": "glyph00960",
+   "width": 1786
+  },
+  {
+   "gid": 961,
+   "name": "glyph00961",
+   "width": 1786
+  },
+  {
+   "gid": 963,
+   "name": "glyph00963",
+   "width": 1786
+  },
+  {
+   "gid": 964,
+   "name": "glyph00964",
+   "width": 1786
+  },
+  {
+   "gid": 965,
+   "name": "glyph00965",
+   "width": 1786
+  },
+  {
+   "gid": 966,
+   "name": "glyph00966",
+   "width": 1786
+  },
+  {
+   "gid": 969,
+   "name": "glyph00969",
+   "width": 1810
+  },
+  {
+   "gid": 970,
+   "name": "glyph00970",
+   "width": 1810
+  },
+  {
+   "gid": 971,
+   "name": "glyph00971",
+   "width": 1810
+  },
+  {
+   "gid": 973,
+   "name": "glyph00973",
+   "width": 1810
+  },
+  {
+   "gid": 974,
+   "name": "glyph00974",
+   "width": 1810
+  },
+  {
+   "gid": 975,
+   "name": "glyph00975",
+   "width": 1810
+  },
+  {
+   "gid": 977,
+   "name": "glyph00977",
+   "width": 1810
+  },
+  {
+   "gid": 978,
+   "name": "glyph00978",
+   "width": 1810
+  },
+  {
+   "gid": 979,
+   "name": "glyph00979",
+   "width": 1810
+  },
+  {
+   "gid": 982,
+   "name": "glyph00982",
+   "width": 1810
+  },
+  {
+   "gid": 983,
+   "name": "glyph00983",
+   "width": 1810
+  },
+  {
+   "gid": 984,
+   "name": "glyph00984",
+   "width": 1810
+  },
+  {
+   "gid": 987,
+   "name": "glyph00987",
+   "width": 1024
+  },
+  {
+   "gid": 996,
+   "name": "glyph00996",
+   "width": 1205
+  },
+  {
+   "gid": 997,
+   "name": "glyph00997",
+   "width": 648
+  },
+  {
+   "gid": 998,
+   "name": "glyph00998",
+   "width": 648
+  },
+  {
+   "gid": 999,
+   "name": "glyph00999",
+   "width": 648
+  },
+  {
+   "gid": 1000,
+   "name": "glyph01000",
+   "width": 648
+  },
+  {
+   "gid": 1001,
+   "name": "glyph01001",
+   "width": 648
+  },
+  {
+   "gid": 1002,
+   "name": "glyph01002",
+   "width": 648
+  },
+  {
+   "gid": 1003,
+   "name": "glyph01003",
+   "width": 648
+  },
+  {
+   "gid": 1004,
+   "name": "glyph01004",
+   "width": 648
+  },
+  {
+   "gid": 1005,
+   "name": "glyph01005",
+   "width": 648
+  },
+  {
+   "gid": 1006,
+   "name": "glyph01006",
+   "width": 648
+  },
+  {
+   "gid": 1007,
+   "name": "glyph01007",
+   "width": 648
+  },
+  {
+   "gid": 1008,
+   "name": "glyph01008",
+   "width": 648
+  },
+  {
+   "gid": 1009,
+   "name": "glyph01009",
+   "width": 648
+  },
+  {
+   "gid": 1010,
+   "name": "glyph01010",
+   "width": 648
+  },
+  {
+   "gid": 1011,
+   "name": "glyph01011",
+   "width": 648
+  },
+  {
+   "gid": 1012,
+   "name": "glyph01012",
+   "width": 648
+  },
+  {
+   "gid": 1013,
+   "name": "glyph01013",
+   "width": 648
+  },
+  {
+   "gid": 1014,
+   "name": "glyph01014",
+   "width": 648
+  },
+  {
+   "gid": 1016,
+   "name": "glyph01016",
+   "width": 1328
+  },
+  {
+   "gid": 1026,
+   "name": "glyph01026",
+   "width": 1272
+  },
+  {
+   "gid": 1028,
+   "name": "glyph01028",
+   "width": 1433
+  },
+  {
+   "gid": 1034,
+   "name": "glyph01034",
+   "width": 1333
+  },
+  {
+   "gid": 1036,
+   "name": "glyph01036",
+   "width": 1333
+  },
+  {
+   "gid": 1039,
+   "name": "glyph01039",
+   "width": 975
+  },
+  {
+   "gid": 1041,
+   "name": "glyph01041",
+   "width": 976
+  },
+  {
+   "gid": 1043,
+   "name": "glyph01043",
+   "width": 1359
+  },
+  {
+   "gid": 1046,
+   "name": "glyph01046",
+   "width": 1024
+  },
+  {
+   "gid": 1062,
+   "name": "glyph01062",
+   "width": 1254
+  },
+  {
+   "gid": 1064,
+   "name": "glyph01064",
+   "width": 1254
+  },
+  {
+   "gid": 1065,
+   "name": "glyph01065",
+   "width": 1582
+  },
+  {
+   "gid": 1067,
+   "name": "glyph01067",
+   "width": 1360
+  },
+  {
+   "gid": 1071,
+   "name": "glyph01071",
+   "width": 1553
+  },
+  {
+   "gid": 1084,
+   "name": "glyph01084",
+   "width": 754
+  },
+  {
+   "gid": 1091,
+   "name": "glyph01091",
+   "width": 1416
+  },
+  {
+   "gid": 1096,
+   "name": "glyph01096",
+   "width": 1156
+  },
+  {
+   "gid": 1097,
+   "name": "glyph01097",
+   "width": 1146
+  },
+  {
+   "gid": 1100,
+   "name": "glyph01100",
+   "width": 1979
+  },
+  {
+   "gid": 1101,
+   "name": "glyph01101",
+   "width": 1979
+  },
+  {
+   "gid": 1119,
+   "name": "glyph01119",
+   "width": 670
+  },
+  {
+   "gid": 1120,
+   "name": "glyph01120",
+   "width": 792
+  },
+  {
+   "gid": 1121,
+   "name": "glyph01121",
+   "width": 826
+  },
+  {
+   "gid": 1124,
+   "name": "glyph01124",
+   "width": 826
+  },
+  {
+   "gid": 1125,
+   "name": "glyph01125",
+   "width": 886
+  },
+  {
+   "gid": 1126,
+   "name": "glyph01126",
+   "width": 414
+  },
+  {
+   "gid": 1127,
+   "name": "glyph01127",
+   "width": 378
+  },
+  {
+   "gid": 1128,
+   "name": "glyph01128",
+   "width": 788
+  },
+  {
+   "gid": 1131,
+   "name": "glyph01131",
+   "width": 823
+  },
+  {
+   "gid": 1132,
+   "name": "glyph01132",
+   "width": 868
+  },
+  {
+   "gid": 1133,
+   "name": "glyph01133",
+   "width": 653
+  },
+  {
+   "gid": 1134,
+   "name": "glyph01134",
+   "width": 931
+  },
+  {
+   "gid": 1135,
+   "name": "glyph01135",
+   "width": 707
+  },
+  {
+   "gid": 1137,
+   "name": "glyph01137",
+   "width": 667
+  },
+  {
+   "gid": 1138,
+   "name": "glyph01138",
+   "width": 796
+  },
+  {
+   "gid": 1139,
+   "name": "glyph01139",
+   "width": 710
+  },
+  {
+   "gid": 1140,
+   "name": "glyph01140",
+   "width": 1002
+  },
+  {
+   "gid": 1141,
+   "name": "glyph01141",
+   "width": 707
+  },
+  {
+   "gid": 1142,
+   "name": "glyph01142",
+   "width": 637
+  },
+  {
+   "gid": 1143,
+   "name": "glyph01143",
+   "width": 697
+  },
+  {
+   "gid": 1144,
+   "name": "glyph01144",
+   "width": 404
+  },
+  {
+   "gid": 1145,
+   "name": "glyph01145",
+   "width": 487
+  },
+  {
+   "gid": 1146,
+   "name": "glyph01146",
+   "width": 432
+  },
+  {
+   "gid": 1147,
+   "name": "glyph01147",
+   "width": 551
+  },
+  {
+   "gid": 1151,
+   "name": "glyph01151",
+   "width": 540
+  },
+  {
+   "gid": 1159,
+   "name": "glyph01159",
+   "width": 226
+  },
+  {
+   "gid": 1166,
+   "name": "glyph01166",
+   "width": 552
+  },
+  {
+   "gid": 1173,
+   "name": "glyph01173",
+   "width": 497
+  },
+  {
+   "gid": 1175,
+   "name": "glyph01175",
+   "width": 472
+  },
+  {
+   "gid": 1176,
+   "name": "glyph01176",
+   "width": 653
+  },
+  {
+   "gid": 1178,
+   "name": "glyph01178",
+   "width": 548
+  },
+  {
+   "gid": 1179,
+   "name": "glyph01179",
+   "width": 588
+  },
+  {
+   "gid": 1180,
+   "name": "glyph01180",
+   "width": 524
+  },
+  {
+   "gid": 1181,
+   "name": "glyph01181",
+   "width": 521
+  },
+  {
+   "gid": 1182,
+   "name": "glyph01182",
+   "width": 512
+  },
+  {
+   "gid": 1183,
+   "name": "glyph01183",
+   "width": 517
+  },
+  {
+   "gid": 1184,
+   "name": "glyph01184",
+   "width": 551
+  },
+  {
+   "gid": 1185,
+   "name": "glyph01185",
+   "width": 527
+  },
+  {
+   "gid": 1186,
+   "name": "glyph01186",
+   "width": 536
+  },
+  {
+   "gid": 1187,
+   "name": "glyph01187",
+   "width": 551
+  },
+  {
+   "gid": 1189,
+   "name": "glyph01189",
+   "width": 344
+  },
+  {
+   "gid": 1192,
+   "name": "glyph01192",
+   "width": 990
+  },
+  {
+   "gid": 1193,
+   "name": "glyph01193",
+   "width": 1139
+  },
+  {
+   "gid": 1196,
+   "name": "glyph01196",
+   "width": 563
+  },
+  {
+   "gid": 1197,
+   "name": "glyph01197",
+   "width": 1021
+  },
+  {
+   "gid": 1198,
+   "name": "glyph01198",
+   "width": 856
+  },
+  {
+   "gid": 1199,
+   "name": "glyph01199",
+   "width": 305
+  },
+  {
+   "gid": 1210,
+   "name": "glyph01210",
+   "width": 1470
+  },
+  {
+   "gid": 1211,
+   "name": "glyph01211",
+   "width": 1507
+  },
+  {
+   "gid": 1212,
+   "name": "glyph01212",
+   "width": 1502
+  },
+  {
+   "gid": 1216,
+   "name": "glyph01216",
+   "width": 1517
+  },
+  {
+   "gid": 1217,
+   "name": "glyph01217",
+   "width": 1517
+  },
+  {
+   "gid": 1218,
+   "name": "glyph01218",
+   "width": 1517
+  },
+  {
+   "gid": 1219,
+   "name": "glyph01219",
+   "width": 1517
+  },
+  {
+   "gid": 1220,
+   "name": "glyph01220",
+   "width": 1517
+  },
+  {
+   "gid": 1221,
+   "name": "glyph01221",
+   "width": 1517
+  },
+  {
+   "gid": 1230,
+   "name": "glyph01230",
+   "width": 1516
+  },
+  {
+   "gid": 1232,
+   "name": "glyph01232",
+   "width": 1516
+  },
+  {
+   "gid": 1233,
+   "name": "glyph01233",
+   "width": 1516
+  },
+  {
+   "gid": 1239,
+   "name": "glyph01239",
+   "width": 648
+  },
+  {
+   "gid": 1240,
+   "name": "glyph01240",
+   "width": 648
+  },
+  {
+   "gid": 1241,
+   "name": "glyph01241",
+   "width": 648
+  },
+  {
+   "gid": 1242,
+   "name": "glyph01242",
+   "width": 648
+  },
+  {
+   "gid": 1243,
+   "name": "glyph01243",
+   "width": 648
+  },
+  {
+   "gid": 1244,
+   "name": "glyph01244",
+   "width": 648
+  },
+  {
+   "gid": 1245,
+   "name": "glyph01245",
+   "width": 648
+  },
+  {
+   "gid": 1246,
+   "name": "glyph01246",
+   "width": 648
+  },
+  {
+   "gid": 1247,
+   "name": "glyph01247",
+   "width": 648
+  },
+  {
+   "gid": 1248,
+   "name": "glyph01248",
+   "width": 648
+  },
+  {
+   "gid": 1249,
+   "name": "glyph01249",
+   "width": 648
+  },
+  {
+   "gid": 1250,
+   "name": "glyph01250",
+   "width": 648
+  },
+  {
+   "gid": 1251,
+   "name": "glyph01251",
+   "width": 648
+  },
+  {
+   "gid": 1252,
+   "name": "glyph01252",
+   "width": 648
+  },
+  {
+   "gid": 1253,
+   "name": "glyph01253",
+   "width": 648
+  },
+  {
+   "gid": 1254,
+   "name": "glyph01254",
+   "width": 648
+  },
+  {
+   "gid": 1255,
+   "name": "glyph01255",
+   "width": 648
+  },
+  {
+   "gid": 1256,
+   "name": "glyph01256",
+   "width": 648
+  },
+  {
+   "gid": 1257,
+   "name": "glyph01257",
+   "width": 1251
+  },
+  {
+   "gid": 1258,
+   "name": "glyph01258",
+   "width": 1251
+  },
+  {
+   "gid": 1259,
+   "name": "glyph01259",
+   "width": 955
+  },
+  {
+   "gid": 1260,
+   "name": "glyph01260",
+   "width": 955
+  },
+  {
+   "gid": 1261,
+   "name": "glyph01261",
+   "width": 893
+  },
+  {
+   "gid": 1262,
+   "name": "glyph01262",
+   "width": 893
+  },
+  {
+   "gid": 1264,
+   "name": "glyph01264",
+   "width": 1172
+  },
+  {
+   "gid": 1265,
+   "name": "glyph01265",
+   "width": 689
+  },
+  {
+   "gid": 1266,
+   "name": "glyph01266",
+   "width": 689
+  },
+  {
+   "gid": 1267,
+   "name": "glyph01267",
+   "width": 689
+  },
+  {
+   "gid": 1268,
+   "name": "glyph01268",
+   "width": 689
+  },
+  {
+   "gid": 1269,
+   "name": "glyph01269",
+   "width": 689
+  },
+  {
+   "gid": 1270,
+   "name": "glyph01270",
+   "width": 689
+  },
+  {
+   "gid": 1271,
+   "name": "glyph01271",
+   "width": 689
+  },
+  {
+   "gid": 1272,
+   "name": "glyph01272",
+   "width": 689
+  },
+  {
+   "gid": 1273,
+   "name": "glyph01273",
+   "width": 689
+  },
+  {
+   "gid": 1274,
+   "name": "glyph01274",
+   "width": 1516
+  },
+  {
+   "gid": 1275,
+   "name": "glyph01275",
+   "width": 1355
+  },
+  {
+   "gid": 1276,
+   "name": "glyph01276",
+   "width": 1355
+  },
+  {
+   "gid": 1277,
+   "name": "glyph01277",
+   "width": 1369
+  },
+  {
+   "gid": 1278,
+   "name": "glyph01278",
+   "width": 1369
+  },
+  {
+   "gid": 1279,
+   "name": "glyph01279",
+   "width": 1415
+  },
+  {
+   "gid": 1280,
+   "name": "glyph01280",
+   "width": 1415
+  },
+  {
+   "gid": 1281,
+   "name": "glyph01281",
+   "width": 1415
+  },
+  {
+   "gid": 1282,
+   "name": "glyph01282",
+   "width": 1415
+  },
+  {
+   "gid": 1283,
+   "name": "glyph01283",
+   "width": 1415
+  },
+  {
+   "gid": 1284,
+   "name": "glyph01284",
+   "width": 1415
+  },
+  {
+   "gid": 1285,
+   "name": "glyph01285",
+   "width": 1415
+  },
+  {
+   "gid": 1286,
+   "name": "glyph01286",
+   "width": 1415
+  },
+  {
+   "gid": 1287,
+   "name": "glyph01287",
+   "width": 1421
+  },
+  {
+   "gid": 1288,
+   "name": "glyph01288",
+   "width": 1421
+  },
+  {
+   "gid": 1289,
+   "name": "glyph01289",
+   "width": 1421
+  },
+  {
+   "gid": 1290,
+   "name": "glyph01290",
+   "width": 1421
+  },
+  {
+   "gid": 1291,
+   "name": "glyph01291",
+   "width": 1421
+  },
+  {
+   "gid": 1292,
+   "name": "glyph01292",
+   "width": 1421
+  },
+  {
+   "gid": 1293,
+   "name": "glyph01293",
+   "width": 1421
+  },
+  {
+   "gid": 1294,
+   "name": "glyph01294",
+   "width": 1421
+  },
+  {
+   "gid": 1295,
+   "name": "glyph01295",
+   "width": 876
+  },
+  {
+   "gid": 1296,
+   "name": "glyph01296",
+   "width": 876
+  },
+  {
+   "gid": 1298,
+   "name": "glyph01298",
+   "width": 876
+  },
+  {
+   "gid": 1299,
+   "name": "glyph01299",
+   "width": 876
+  },
+  {
+   "gid": 1300,
+   "name": "glyph01300",
+   "width": 876
+  },
+  {
+   "gid": 1301,
+   "name": "glyph01301",
+   "width": 876
+  },
+  {
+   "gid": 1302,
+   "name": "glyph01302",
+   "width": 876
+  },
+  {
+   "gid": 1304,
+   "name": "glyph01304",
+   "width": 876
+  },
+  {
+   "gid": 1305,
+   "name": "glyph01305",
+   "width": 876
+  },
+  {
+   "gid": 1306,
+   "name": "glyph01306",
+   "width": 876
+  },
+  {
+   "gid": 1307,
+   "name": "glyph01307",
+   "width": 876
+  },
+  {
+   "gid": 1308,
+   "name": "glyph01308",
+   "width": 876
+  },
+  {
+   "gid": 1309,
+   "name": "glyph01309",
+   "width": 876
+  },
+  {
+   "gid": 1310,
+   "name": "glyph01310",
+   "width": 876
+  },
+  {
+   "gid": 1311,
+   "name": "glyph01311",
+   "width": 876
+  },
+  {
+   "gid": 1312,
+   "name": "glyph01312",
+   "width": 876
+  },
+  {
+   "gid": 1316,
+   "name": "glyph01316",
+   "width": 633
+  },
+  {
+   "gid": 1317,
+   "name": "glyph01317",
+   "width": 327
+  },
+  {
+   "gid": 1318,
+   "name": "glyph01318",
+   "width": 574
+  },
+  {
+   "gid": 1319,
+   "name": "glyph01319",
+   "width": 552
+  },
+  {
+   "gid": 1320,
+   "name": "glyph01320",
+   "width": 448
+  },
+  {
+   "gid": 1321,
+   "name": "glyph01321",
+   "width": 622
+  },
+  {
+   "gid": 1322,
+   "name": "glyph01322",
+   "width": 480
+  },
+  {
+   "gid": 1325,
+   "name": "glyph01325",
+   "width": 882
+  },
+  {
+   "gid": 1331,
+   "name": "glyph01331",
+   "width": 899
+  },
+  {
+   "gid": 1333,
+   "name": "glyph01333",
+   "width": 1024
+  },
+  {
+   "gid": 1334,
+   "name": "glyph01334",
+   "width": 1024
+  },
+  {
+   "gid": 1335,
+   "name": "glyph01335",
+   "width": 1024
+  },
+  {
+   "gid": 1337,
+   "name": "glyph01337",
+   "width": 1608
+  },
+  {
+   "gid": 1339,
+   "name": "glyph01339",
+   "width": 1608
+  },
+  {
+   "gid": 1341,
+   "name": "glyph01341",
+   "width": 244
+  },
+  {
+   "gid": 1342,
+   "name": "glyph01342",
+   "width": 272
+  },
+  {
+   "gid": 1343,
+   "name": "glyph01343",
+   "width": 331
+  },
+  {
+   "gid": 1344,
+   "name": "glyph01344",
+   "width": 552
+  },
+  {
+   "gid": 1345,
+   "name": "glyph01345",
+   "width": 413
+  },
+  {
+   "gid": 1346,
+   "name": "glyph01346",
+   "width": 500
+  },
+  {
+   "gid": 1347,
+   "name": "glyph01347",
+   "width": 448
+  },
+  {
+   "gid": 1348,
+   "name": "glyph01348",
+   "width": 521
+  },
+  {
+   "gid": 1349,
+   "name": "glyph01349",
+   "width": 521
+  },
+  {
+   "gid": 1350,
+   "name": "glyph01350",
+   "width": 449
+  },
+  {
+   "gid": 1354,
+   "name": "glyph01354",
+   "width": 1707
+  },
+  {
+   "gid": 1356,
+   "name": "glyph01356",
+   "width": 1350
+  },
+  {
+   "gid": 1361,
+   "name": "glyph01361",
+   "width": 1579
+  },
+  {
+   "gid": 1364,
+   "name": "glyph01364",
+   "width": 1516
+  },
+  {
+   "gid": 1371,
+   "name": "glyph01371",
+   "width": 984
+  },
+  {
+   "gid": 1373,
+   "name": "glyph01373",
+   "width": 520
+  },
+  {
+   "gid": 1374,
+   "name": "glyph01374",
+   "width": 592
+  },
+  {
+   "gid": 1376,
+   "name": "glyph01376",
+   "width": 559
+  },
+  {
+   "gid": 1377,
+   "name": "glyph01377",
+   "width": 763
+  },
+  {
+   "gid": 1379,
+   "name": "glyph01379",
+   "width": 559
+  },
+  {
+   "gid": 1380,
+   "name": "glyph01380",
+   "width": 763
+  },
+  {
+   "gid": 1382,
+   "name": "glyph01382",
+   "width": 559
+  },
+  {
+   "gid": 1383,
+   "name": "glyph01383",
+   "width": 763
+  },
+  {
+   "gid": 1384,
+   "name": "glyph01384",
+   "width": 396
+  },
+  {
+   "gid": 1385,
+   "name": "glyph01385",
+   "width": 559
+  },
+  {
+   "gid": 1386,
+   "name": "glyph01386",
+   "width": 763
+  },
+  {
+   "gid": 1388,
+   "name": "glyph01388",
+   "width": 559
+  },
+  {
+   "gid": 1389,
+   "name": "glyph01389",
+   "width": 763
+  },
+  {
+   "gid": 1391,
+   "name": "glyph01391",
+   "width": 754
+  },
+  {
+   "gid": 1392,
+   "name": "glyph01392",
+   "width": 977
+  },
+  {
+   "gid": 1394,
+   "name": "glyph01394",
+   "width": 754
+  },
+  {
+   "gid": 1395,
+   "name": "glyph01395",
+   "width": 977
+  },
+  {
+   "gid": 1397,
+   "name": "glyph01397",
+   "width": 754
+  },
+  {
+   "gid": 1398,
+   "name": "glyph01398",
+   "width": 977
+  },
+  {
+   "gid": 1400,
+   "name": "glyph01400",
+   "width": 754
+  },
+  {
+   "gid": 1401,
+   "name": "glyph01401",
+   "width": 977
+  },
+  {
+   "gid": 1403,
+   "name": "glyph01403",
+   "width": 754
+  },
+  {
+   "gid": 1404,
+   "name": "glyph01404",
+   "width": 977
+  },
+  {
+   "gid": 1406,
+   "name": "glyph01406",
+   "width": 1211
+  },
+  {
+   "gid": 1407,
+   "name": "glyph01407",
+   "width": 1413
+  },
+  {
+   "gid": 1409,
+   "name": "glyph01409",
+   "width": 1211
+  },
+  {
+   "gid": 1410,
+   "name": "glyph01410",
+   "width": 1413
+  },
+  {
+   "gid": 1411,
+   "name": "glyph01411",
+   "width": 1153
+  },
+  {
+   "gid": 1412,
+   "name": "glyph01412",
+   "width": 1211
+  },
+  {
+   "gid": 1413,
+   "name": "glyph01413",
+   "width": 1413
+  },
+  {
+   "gid": 1414,
+   "name": "glyph01414",
+   "width": 1032
+  },
+  {
+   "gid": 1415,
+   "name": "glyph01415",
+   "width": 1092
+  },
+  {
+   "gid": 1416,
+   "name": "glyph01416",
+   "width": 1032
+  },
+  {
+   "gid": 1417,
+   "name": "glyph01417",
+   "width": 1092
+  },
+  {
+   "gid": 1418,
+   "name": "glyph01418",
+   "width": 743
+  },
+  {
+   "gid": 1419,
+   "name": "glyph01419",
+   "width": 800
+  },
+  {
+   "gid": 1420,
+   "name": "glyph01420",
+   "width": 743
+  },
+  {
+   "gid": 1421,
+   "name": "glyph01421",
+   "width": 800
+  },
+  {
+   "gid": 1423,
+   "name": "glyph01423",
+   "width": 480
+  },
+  {
+   "gid": 1424,
+   "name": "glyph01424",
+   "width": 231
+  },
+  {
+   "gid": 1425,
+   "name": "glyph01425",
+   "width": 1135
+  },
+  {
+   "gid": 1426,
+   "name": "glyph01426",
+   "width": 97
+  },
+  {
+   "gid": 1429,
+   "name": "glyph01429",
+   "width": 1730
+  },
+  {
+   "gid": 1433,
+   "name": "glyph01433",
+   "width": 1231
+  },
+  {
+   "gid": 1447,
+   "name": "glyph01447",
+   "width": 832
+  },
+  {
+   "gid": 1448,
+   "name": "glyph01448",
+   "width": 832
+  },
+  {
+   "gid": 1449,
+   "name": "glyph01449",
+   "width": 832
+  },
+  {
+   "gid": 1453,
+   "name": "glyph01453",
+   "width": 1525
+  },
+  {
+   "gid": 1456,
+   "name": "glyph01456",
+   "width": 997
+  },
+  {
+   "gid": 1459,
+   "name": "glyph01459",
+   "width": 1322
+  },
+  {
+   "gid": 1461,
+   "name": "glyph01461",
+   "width": 1322
+  },
+  {
+   "gid": 1464,
+   "name": "glyph01464",
+   "width": 1570
+  },
+  {
+   "gid": 1475,
+   "name": "glyph01475",
+   "width": 1031
+  },
+  {
+   "gid": 1478,
+   "name": "glyph01478",
+   "width": 1031
+  },
+  {
+   "gid": 1480,
+   "name": "glyph01480",
+   "width": 1128
+  },
+  {
+   "gid": 1484,
+   "name": "glyph01484",
+   "width": 1144
+  },
+  {
+   "gid": 1488,
+   "name": "glyph01488",
+   "width": 2411
+  },
+  {
+   "gid": 1491,
+   "name": "glyph01491",
+   "width": 791
+  },
+  {
+   "gid": 1493,
+   "name": "glyph01493",
+   "width": 1784
+  },
+  {
+   "gid": 1494,
+   "name": "glyph01494",
+   "width": 1685
+  },
+  {
+   "gid": 1496,
+   "name": "glyph01496",
+   "width": 1987
+  },
+  {
+   "gid": 1497,
+   "name": "glyph01497",
+   "width": 1244
+  },
+  {
+   "gid": 1498,
+   "name": "glyph01498",
+   "width": 1603
+  },
+  {
+   "gid": 1499,
+   "name": "glyph01499",
+   "width": 1154
+  },
+  {
+   "gid": 1500,
+   "name": "glyph01500",
+   "width": 1247
+  },
+  {
+   "gid": 1503,
+   "name": "glyph01503",
+   "width": 1110
+  },
+  {
+   "gid": 1512,
+   "name": "glyph01512",
+   "width": 1241
+  },
+  {
+   "gid": 1513,
+   "name": "glyph01513",
+   "width": 1189
+  },
+  {
+   "gid": 1514,
+   "name": "glyph01514",
+   "width": 1195
+  },
+  {
+   "gid": 1528,
+   "name": "glyph01528",
+   "width": 860
+  },
+  {
+   "gid": 1536,
+   "name": "glyph01536",
+   "width": 1090
+  },
+  {
+   "gid": 1537,
+   "name": "glyph01537",
+   "width": 1090
+  },
+  {
+   "gid": 1538,
+   "name": "glyph01538",
+   "width": 1090
+  },
+  {
+   "gid": 1539,
+   "name": "glyph01539",
+   "width": 1090
+  },
+  {
+   "gid": 1541,
+   "name": "glyph01541",
+   "width": 1090
+  },
+  {
+   "gid": 1545,
+   "name": "glyph01545",
+   "width": 1189
+  },
+  {
+   "gid": 1546,
+   "name": "glyph01546",
+   "width": 1189
+  },
+  {
+   "gid": 1548,
+   "name": "glyph01548",
+   "width": 1189
+  },
+  {
+   "gid": 1553,
+   "name": "glyph01553",
+   "width": 1635
+  },
+  {
+   "gid": 1554,
+   "name": "glyph01554",
+   "width": 1635
+  },
+  {
+   "gid": 1556,
+   "name": "glyph01556",
+   "width": 1635
+  },
+  {
+   "gid": 1559,
+   "name": "glyph01559",
+   "width": 1635
+  },
+  {
+   "gid": 1560,
+   "name": "glyph01560",
+   "width": 1635
+  },
+  {
+   "gid": 1563,
+   "name": "glyph01563",
+   "width": 1635
+  },
+  {
+   "gid": 1564,
+   "name": "glyph01564",
+   "width": 1635
+  },
+  {
+   "gid": 1565,
+   "name": "glyph01565",
+   "width": 2424
+  },
+  {
+   "gid": 1566,
+   "name": "glyph01566",
+   "width": 1465
+  },
+  {
+   "gid": 1583,
+   "name": "glyph01583",
+   "width": 676
+  },
+  {
+   "gid": 1589,
+   "name": "glyph01589",
+   "width": 1144
+  },
+  {
+   "gid": 1592,
+   "name": "glyph01592",
+   "width": 1961
+  },
+  {
+   "gid": 1594,
+   "name": "glyph01594",
+   "width": 377
+  },
+  {
+   "gid": 1603,
+   "name": "glyph01603",
+   "width": 1307
+  },
+  {
+   "gid": 1605,
+   "name": "glyph01605",
+   "width": 804
+  },
+  {
+   "gid": 1612,
+   "name": "glyph01612",
+   "width": 1847
+  },
+  {
+   "gid": 1613,
+   "name": "glyph01613",
+   "width": 1847
+  },
+  {
+   "gid": 1614,
+   "name": "glyph01614",
+   "width": 1847
+  },
+  {
+   "gid": 1617,
+   "name": "glyph01617",
+   "width": 969
+  },
+  {
+   "gid": 1632,
+   "name": "glyph01632",
+   "width": 1732
+  },
+  {
+   "gid": 1633,
+   "name": "glyph01633",
+   "width": 1725
+  },
+  {
+   "gid": 1637,
+   "name": "glyph01637",
+   "width": 1260
+  },
+  {
+   "gid": 1638,
+   "name": "glyph01638",
+   "width": 3825
+  },
+  {
+   "gid": 1645,
+   "name": "glyph01645",
+   "width": 3256
+  },
+  {
+   "gid": 1649,
+   "name": "glyph01649",
+   "width": 3686
+  },
+  {
+   "gid": 1651,
+   "name": "glyph01651",
+   "width": 3075
+  },
+  {
+   "gid": 1652,
+   "name": "glyph01652",
+   "width": 3075
+  },
+  {
+   "gid": 1654,
+   "name": "glyph01654",
+   "width": 3256
+  },
+  {
+   "gid": 1655,
+   "name": "glyph01655",
+   "width": 3256
+  },
+  {
+   "gid": 1656,
+   "name": "glyph01656",
+   "width": 3256
+  },
+  {
+   "gid": 1657,
+   "name": "glyph01657",
+   "width": 3256
+  },
+  {
+   "gid": 1658,
+   "name": "glyph01658",
+   "width": 3783
+  },
+  {
+   "gid": 1659,
+   "name": "glyph01659",
+   "width": 3103
+  },
+  {
+   "gid": 1660,
+   "name": "glyph01660",
+   "width": 3312
+  },
+  {
+   "gid": 1661,
+   "name": "glyph01661",
+   "width": 3441
+  },
+  {
+   "gid": 1662,
+   "name": "glyph01662",
+   "width": 3439
+  },
+  {
+   "gid": 1663,
+   "name": "glyph01663",
+   "width": 3780
+  },
+  {
+   "gid": 1667,
+   "name": "glyph01667",
+   "width": 480
+  },
+  {
+   "gid": 1668,
+   "name": "glyph01668",
+   "width": 480
+  },
+  {
+   "gid": 1669,
+   "name": "glyph01669",
+   "width": 480
+  },
+  {
+   "gid": 1670,
+   "name": "glyph01670",
+   "width": 480
+  },
+  {
+   "gid": 1671,
+   "name": "glyph01671",
+   "width": 480
+  },
+  {
+   "gid": 1672,
+   "name": "glyph01672",
+   "width": 480
+  },
+  {
+   "gid": 1673,
+   "name": "glyph01673",
+   "width": 231
+  },
+  {
+   "gid": 1674,
+   "name": "glyph01674",
+   "width": 231
+  },
+  {
+   "gid": 1675,
+   "name": "glyph01675",
+   "width": 231
+  },
+  {
+   "gid": 1676,
+   "name": "glyph01676",
+   "width": 231
+  },
+  {
+   "gid": 1677,
+   "name": "glyph01677",
+   "width": 231
+  },
+  {
+   "gid": 1678,
+   "name": "glyph01678",
+   "width": 231
+  },
+  {
+   "gid": 1681,
+   "name": "glyph01681",
+   "width": 1361
+  },
+  {
+   "gid": 1684,
+   "name": "glyph01684",
+   "width": 1612
+  },
+  {
+   "gid": 1685,
+   "name": "glyph01685",
+   "width": 1297
+  },
+  {
+   "gid": 1686,
+   "name": "glyph01686",
+   "width": 1065
+  },
+  {
+   "gid": 1687,
+   "name": "glyph01687",
+   "width": 772
+  },
+  {
+   "gid": 1688,
+   "name": "glyph01688",
+   "width": 1228
+  },
+  {
+   "gid": 1689,
+   "name": "glyph01689",
+   "width": 513
+  },
+  {
+   "gid": 1693,
+   "name": "glyph01693",
+   "width": 1312
+  },
+  {
+   "gid": 1696,
+   "name": "glyph01696",
+   "width": 3436
+  },
+  {
+   "gid": 1699,
+   "name": "glyph01699",
+   "width": 1679
+  },
+  {
+   "gid": 1702,
+   "name": "glyph01702",
+   "width": 1679
+  },
+  {
+   "gid": 1706,
+   "name": "glyph01706",
+   "width": 1577
+  },
+  {
+   "gid": 1708,
+   "name": "glyph01708",
+   "width": 1619
+  },
+  {
+   "gid": 1713,
+   "name": "glyph01713",
+   "width": 2073
+  },
+  {
+   "gid": 1716,
+   "name": "glyph01716",
+   "width": 1729
+  },
+  {
+   "gid": 1724,
+   "name": "glyph01724",
+   "width": 1132
+  },
+  {
+   "gid": 1728,
+   "name": "glyph01728",
+   "width": 1650
+  },
+  {
+   "gid": 1730,
+   "name": "glyph01730",
+   "width": 2146
+  },
+  {
+   "gid": 1731,
+   "name": "glyph01731",
+   "width": 1166
+  },
+  {
+   "gid": 1739,
+   "name": "glyph01739",
+   "width": 1514
+  },
+  {
+   "gid": 1745,
+   "name": "glyph01745",
+   "width": 3075
+  },
+  {
+   "gid": 1746,
+   "name": "glyph01746",
+   "width": 1341
+  },
+  {
+   "gid": 1751,
+   "name": "glyph01751",
+   "width": 1549
+  },
+  {
+   "gid": 1752,
+   "name": "glyph01752",
+   "width": 1549
+  },
+  {
+   "gid": 1753,
+   "name": "glyph01753",
+   "width": 1172
+  },
+  {
+   "gid": 1754,
+   "name": "glyph01754",
+   "width": 1476
+  },
+  {
+   "gid": 1755,
+   "name": "glyph01755",
+   "width": 3462
+  },
+  {
+   "gid": 1756,
+   "name": "glyph01756",
+   "width": 3427
+  },
+  {
+   "gid": 1757,
+   "name": "glyph01757",
+   "width": 3447
+  },
+  {
+   "gid": 1760,
+   "name": "glyph01760",
+   "width": 360
+  },
+  {
+   "gid": 1761,
+   "name": "glyph01761",
+   "width": 1335
+  },
+  {
+   "gid": 1763,
+   "name": "glyph01763",
+   "width": 690
+  },
+  {
+   "gid": 1765,
+   "name": "glyph01765",
+   "width": 3897
+  },
+  {
+   "gid": 1766,
+   "name": "glyph01766",
+   "width": 3897
+  },
+  {
+   "gid": 1767,
+   "name": "glyph01767",
+   "width": 3927
+  },
+  {
+   "gid": 1768,
+   "name": "glyph01768",
+   "width": 3927
+  },
+  {
+   "gid": 1769,
+   "name": "glyph01769",
+   "width": 3484
+  },
+  {
+   "gid": 1770,
+   "name": "glyph01770",
+   "width": 3484
+  },
+  {
+   "gid": 1771,
+   "name": "glyph01771",
+   "width": 3432
+  },
+  {
+   "gid": 1772,
+   "name": "glyph01772",
+   "width": 3432
+  },
+  {
+   "gid": 1773,
+   "name": "glyph01773",
+   "width": 3455
+  },
+  {
+   "gid": 1775,
+   "name": "glyph01775",
+   "width": 1986
+  },
+  {
+   "gid": 1776,
+   "name": "glyph01776",
+   "width": 1231
+  },
+  {
+   "gid": 1787,
+   "name": "beta.space",
+   "width": 512
+  }
+ ],
+ "empty_outline_count": 724,
+ "zero_width_with_outline": [
+  {
+   "gid": 2,
+   "name": "glyph00002"
+  },
+  {
+   "gid": 3,
+   "name": "glyph00003"
+  },
+  {
+   "gid": 4,
+   "name": "glyph00004"
+  },
+  {
+   "gid": 5,
+   "name": "glyph00005"
+  },
+  {
+   "gid": 12,
+   "name": "glyph00012"
+  },
+  {
+   "gid": 28,
+   "name": "glyph00028"
+  },
+  {
+   "gid": 216,
+   "name": "glyph00216"
+  },
+  {
+   "gid": 217,
+   "name": "glyph00217"
+  },
+  {
+   "gid": 218,
+   "name": "glyph00218"
+  },
+  {
+   "gid": 219,
+   "name": "glyph00219"
+  },
+  {
+   "gid": 220,
+   "name": "glyph00220"
+  },
+  {
+   "gid": 221,
+   "name": "glyph00221"
+  },
+  {
+   "gid": 222,
+   "name": "glyph00222"
+  },
+  {
+   "gid": 223,
+   "name": "glyph00223"
+  },
+  {
+   "gid": 224,
+   "name": "glyph00224"
+  },
+  {
+   "gid": 227,
+   "name": "glyph00227"
+  },
+  {
+   "gid": 1204,
+   "name": "glyph01204"
+  },
+  {
+   "gid": 1205,
+   "name": "glyph01205"
+  },
+  {
+   "gid": 1206,
+   "name": "glyph01206"
+  },
+  {
+   "gid": 1207,
+   "name": "glyph01207"
+  },
+  {
+   "gid": 1208,
+   "name": "glyph01208"
+  },
+  {
+   "gid": 1315,
+   "name": "glyph01315"
+  },
+  {
+   "gid": 1351,
+   "name": "glyph01351"
+  },
+  {
+   "gid": 1352,
+   "name": "glyph01352"
+  },
+  {
+   "gid": 1366,
+   "name": "glyph01366"
+  },
+  {
+   "gid": 1779,
+   "name": "beta.hamzaBelow"
+  }
+ ],
+ "cmap": {
+  "total": 1199,
+  "pua_count": 1092,
+  "pua_min": "0xe001",
+  "pua_max": "0xe71e"
+ },
+ "unmapped_glyphs_count": 728,
+ "GDEF": {
+  "class_counts": {
+   "1": 203,
+   "3": 15,
+   "2": 294
+  },
+  "ligCaret_entries": 0,
+  "has_MarkAttachClassDef": false
+ },
+ "GSUB_features": [
+  {
+   "index": 0,
+   "tag": "ccmp",
+   "lookups": [
+    0
+   ]
+  },
+  {
+   "index": 1,
+   "tag": "fina",
+   "lookups": [
+    3
+   ]
+  },
+  {
+   "index": 2,
+   "tag": "init",
+   "lookups": [
+    1
+   ]
+  },
+  {
+   "index": 3,
+   "tag": "medi",
+   "lookups": [
+    2
+   ]
+  },
+  {
+   "index": 4,
+   "tag": "rlig",
+   "lookups": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    1431,
+    1432,
+    1433,
+    1434,
+    1435,
+    1436,
+    1437,
+    1438,
+    1439,
+    1440,
+    1441,
+    1442,
+    1443,
+    1444,
+    1445,
+    1446,
+    1447,
+    1448,
+    1449,
+    1450,
+    1451,
+    1452,
+    1453,
+    1454,
+    1455,
+    1456,
+    1457,
+    1458,
+    1459,
+    1460,
+    1461,
+    1466,
+    1467,
+    1468
+   ]
+  },
+  {
+   "index": 5,
+   "tag": "salt",
+   "lookups": [
+    1471
+   ]
+  },
+  {
+   "index": 6,
+   "tag": "ss01",
+   "lookups": [
+    11,
+    1469
+   ]
+  },
+  {
+   "index": 7,
+   "tag": "ss02",
+   "lookups": [
+    1472,
+    1473
+   ]
+  },
+  {
+   "index": 8,
+   "tag": "swsh",
+   "lookups": [
+    13,
+    1470,
+    1472,
+    1473
+   ]
+  }
+ ],
+ "GSUB_feature_tags": [
+  "ccmp",
+  "fina",
+  "init",
+  "medi",
+  "rlig",
+  "salt",
+  "ss01",
+  "ss02",
+  "swsh"
+ ],
+ "GSUB_lookup_count": 1474,
+ "ss02_swsh": {
+  "ss02": [
+   {
+    "lookup": 1472,
+    "type": 4,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "LigatureSubst",
+      "n": 42,
+      "sample": {
+       "glyph00170": [
+        {
+         "comp": [
+          "glyph00204"
+         ],
+         "out": "glyph01571"
+        }
+       ],
+       "glyph00186": [
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00077"
+         ],
+         "out": "glyph01764"
+        },
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00097"
+         ],
+         "out": "glyph01764"
+        },
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00100"
+         ],
+         "out": "glyph01764"
+        }
+       ],
+       "glyph00187": [
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00077"
+         ],
+         "out": "glyph01764"
+        },
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00097"
+         ],
+         "out": "glyph01764"
+        },
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00100"
+         ],
+         "out": "glyph01764"
+        }
+       ],
+       "glyph00190": [
+        {
+         "comp": [
+          "glyph00147",
+          "glyph00191"
+         ],
+         "out": "glyph01717"
+        },
+        {
+         "comp": [
+          "glyph00151",
+          "glyph00191"
+         ],
+         "out": "glyph01718"
+        },
+        {
+         "comp": [
+          "glyph00139",
+          "glyph00633"
+         ],
+         "out": "glyph01719"
+        }
+       ],
+       "glyph00484": [
+        {
+         "comp": [
+          "glyph00095"
+         ],
+         "out": "glyph00953"
+        }
+       ],
+       "glyph00485": [
+        {
+         "comp": [
+          "glyph00095"
+         ],
+         "out": "glyph00972"
+        }
+       ]
+      }
+     }
+    ],
+    "rules": 42
+   },
+   {
+    "lookup": 1473,
+    "type": 1,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "SingleSubst",
+      "n": 51,
+      "sample": {
+       "glyph00070": "glyph01396",
+       "glyph00071": "glyph01399",
+       "glyph00077": "glyph01393",
+       "glyph00078": "glyph01402",
+       "glyph00098": "glyph01642",
+       "glyph00100": "glyph01643",
+       "glyph00101": "glyph01664",
+       "glyph00103": "glyph01641"
+      }
+     }
+    ],
+    "rules": 51
+   }
+  ],
+  "swsh": [
+   {
+    "lookup": 13,
+    "type": 1,
+    "flag": 0,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "SingleSubst",
+      "n": 2,
+      "sample": {
+       "glyph00178": "glyph01365",
+       "glyph00179": "glyph01440"
+      }
+     }
+    ],
+    "rules": 2
+   },
+   {
+    "lookup": 1470,
+    "type": 1,
+    "flag": 0,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "SingleSubst",
+      "n": 4,
+      "sample": {
+       "manual02.KAF_I": "manual02.KAF_I.swash",
+       "manual02.KAF_M": "manual02.KAF_M.swash",
+       "manual02.kafAlif.initial": "manual02.kafAlif.initial.swash",
+       "manual02.kafLamMeem.medial": "manual02.kafLamMeem.medial.swash"
+      }
+     }
+    ],
+    "rules": 4
+   },
+   {
+    "lookup": 1472,
+    "type": 4,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "LigatureSubst",
+      "n": 42,
+      "sample": {
+       "glyph00170": [
+        {
+         "comp": [
+          "glyph00204"
+         ],
+         "out": "glyph01571"
+        }
+       ],
+       "glyph00186": [
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00077"
+         ],
+         "out": "glyph01764"
+        },
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00097"
+         ],
+         "out": "glyph01764"
+        },
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00100"
+         ],
+         "out": "glyph01764"
+        }
+       ],
+       "glyph00187": [
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00077"
+         ],
+         "out": "glyph01764"
+        },
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00097"
+         ],
+         "out": "glyph01764"
+        },
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00100"
+         ],
+         "out": "glyph01764"
+        }
+       ],
+       "glyph00190": [
+        {
+         "comp": [
+          "glyph00147",
+          "glyph00191"
+         ],
+         "out": "glyph01717"
+        },
+        {
+         "comp": [
+          "glyph00151",
+          "glyph00191"
+         ],
+         "out": "glyph01718"
+        },
+        {
+         "comp": [
+          "glyph00139",
+          "glyph00633"
+         ],
+         "out": "glyph01719"
+        }
+       ],
+       "glyph00484": [
+        {
+         "comp": [
+          "glyph00095"
+         ],
+         "out": "glyph00953"
+        }
+       ],
+       "glyph00485": [
+        {
+         "comp": [
+          "glyph00095"
+         ],
+         "out": "glyph00972"
+        }
+       ]
+      }
+     }
+    ],
+    "rules": 42
+   },
+   {
+    "lookup": 1473,
+    "type": 1,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "SingleSubst",
+      "n": 51,
+      "sample": {
+       "glyph00070": "glyph01396",
+       "glyph00071": "glyph01399",
+       "glyph00077": "glyph01393",
+       "glyph00078": "glyph01402",
+       "glyph00098": "glyph01642",
+       "glyph00100": "glyph01643",
+       "glyph00101": "glyph01664",
+       "glyph00103": "glyph01641"
+      }
+     }
+    ],
+    "rules": 51
+   }
+  ],
+  "salt": [
+   {
+    "lookup": 1471,
+    "type": 3,
+    "flag": 0,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "AlternateSubst",
+      "n": 218,
+      "sample": {
+       "glyph00001": [
+        "glyph00032",
+        "glyph00992"
+       ],
+       "glyph00007": [
+        "glyph00226",
+        "glyph00033",
+        "glyph00070",
+        "glyph00090",
+        "glyph01572",
+        "glyph00042",
+        "glyph00080",
+        "glyph00502",
+        "glyph00051",
+        "glyph00348",
+        "glyph00060",
+        "glyph01584",
+        "glyph00901",
+        "glyph01526",
+        "glyph01581",
+        "glyph00751",
+        "glyph00484",
+        "glyph00415",
+        "glyph01588",
+        "glyph00742",
+        "glyph01575",
+        "glyph00846",
+        "glyph01609",
+        "glyph01542",
+        "glyph00244",
+        "glyph00253",
+        "glyph00516",
+        "glyph01741",
+        "glyph01430",
+        "glyph00330",
+        "glyph00548"
+       ],
+       "glyph00008": [
+        "glyph00071",
+        "glyph00034",
+        "glyph00226",
+        "glyph00091",
+        "glyph00052",
+        "glyph00603",
+        "glyph00043",
+        "glyph00061",
+        "glyph00485",
+        "glyph01543",
+        "glyph00734",
+        "glyph00416",
+        "glyph00254",
+        "glyph01527",
+        "glyph00349",
+        "glyph00743",
+        "glyph00081",
+        "glyph01483",
+        "glyph00245",
+        "glyph00752",
+        "glyph00633",
+        "glyph01231"
+       ],
+       "glyph00009": [
+        "glyph00072",
+        "glyph00035",
+        "glyph00044",
+        "glyph00092",
+        "glyph00604"
+       ],
+       "glyph00010": [
+        "glyph00036",
+        "glyph00045",
+        "glyph00073",
+        "glyph01049",
+        "glyph00063",
+        "glyph00519",
+        "glyph01574",
+        "glyph00083"
+       ],
+       "glyph00016": [
+        "glyph00017"
+       ],
+       "glyph00020": [
+        "glyph00022"
+       ],
+       "glyph00021": [
+        "glyph00023"
+       ]
+      }
+     }
+    ],
+    "rules": 218
+   }
+  ],
+  "rlig": [
+   {
+    "lookup": 4,
+    "type": 4,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "LigatureSubst",
+      "n": 22,
+      "sample": {
+       "glyph00033": [
+        {
+         "comp": [
+          "glyph00077",
+          "glyph00112",
+          "glyph00097"
+         ],
+         "out": "glyph01734"
+        }
+       ],
+       "glyph00034": [
+        {
+         "comp": [
+          "glyph00077",
+          "glyph00112",
+          "glyph00097"
+         ],
+         "out": "glyph01735"
+        }
+       ],
+       "glyph00035": [
+        {
+         "comp": [
+          "glyph00077",
+          "glyph00112",
+          "glyph00097"
+         ],
+         "out": "beta05.tooth_yeh_jeem_yeh.062B"
+        }
+       ],
+       "glyph00036": [
+        {
+         "comp": [
+          "glyph00077",
+          "glyph00120",
+          "beta.altHeh.medial.pending",
+          "glyph00203"
+         ],
+         "out": "glyph01468"
+        },
+        {
+         "comp": [
+          "glyph00120",
+          "beta.altHeh.medial.pending",
+          "glyph00097"
+         ],
+         "out": "glyph01099"
+        },
+        {
+         "comp": [
+          "glyph00077",
+          "glyph00112",
+          "glyph00097"
+         ],
+         "out": "beta05.tooth_yeh_jeem_yeh.067E"
+        }
+       ],
+       "glyph00040": [
+        {
+         "comp": [
+          "glyph00077",
+          "glyph00112",
+          "glyph00097"
+         ],
+         "out": "beta05.tooth_yeh_jeem_yeh.064A"
+        }
+       ],
+       "glyph00041": [
+        {
+         "comp": [
+          "glyph00077",
+          "glyph00112",
+          "glyph00097"
+         ],
+         "out": "beta05.tooth_yeh_jeem_yeh.0646"
+        }
+       ]
+      }
+     }
+    ],
+    "rules": 22
+   },
+   {
+    "lookup": 5,
+    "type": 4,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "LigatureSubst",
+      "n": 8,
+      "sample": {
+       "glyph00186": [
+        {
+         "comp": [
+          "glyph00001"
+         ],
+         "out": "glyph00206"
+        },
+        {
+         "comp": [
+          "glyph00017"
+         ],
+         "out": "glyph00210"
+        },
+        {
+         "comp": [
+          "glyph00019"
+         ],
+         "out": "glyph00212"
+        }
+       ],
+       "glyph00187": [
+        {
+         "comp": [
+          "glyph00001"
+         ],
+         "out": "glyph00207"
+        },
+        {
+         "comp": [
+          "glyph00017"
+         ],
+         "out": "glyph00211"
+        },
+        {
+         "comp": [
+          "glyph00019"
+         ],
+         "out": "glyph00213"
+        }
+       ]
+      }
+     }
+    ],
+    "rules": 8
+   },
+   {
+    "lookup": 6,
+    "type": 4,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "LigatureSubst",
+      "n": 17,
+      "sample": {
+       "glyph00032": [
+        {
+         "comp": [
+          "glyph00186",
+          "glyph00179",
+          "glyph00187",
+          "glyph00191",
+          "glyph00001",
+          "glyph00008"
+         ],
+         "out": "manual02.KAF_M"
+        },
+        {
+         "comp": [
+          "glyph00186",
+          "glyph00112",
+          "glyph00191",
+          "glyph00001",
+          "glyph00185"
+         ],
+         "out": "manual02.T2_29"
+        },
+        {
+         "comp": [
+          "glyph00186",
+          "glyph00070",
+          "glyph00108",
+          "glyph00129"
+         ],
+         "out": "manual02.T2_08"
+        }
+       ],
+       "glyph00033": [
+        {
+         "comp": [
+          "glyph00226",
+          "glyph00196",
+          "glyph00226",
+          "glyph00077",
+          "glyph00226",
+          "glyph00113"
+         ],
+         "out": "manual02.T2_35"
+        },
+        {
+         "comp": [
+          "glyph00196",
+          "glyph00077",
+          "glyph00113"
+         ],
+         "out": "manual02.T2_35"
+        }
+       ],
+       "glyph00034": [
+        {
+         "comp": [
+          "glyph00226",
+          "glyph00072",
+          "glyph00226",
+          "glyph00070",
+          "glyph00226",
+          "glyph00091"
+         ],
+         "out": "manual02.T2_21"
+        },
+        {
+         "comp": [
+          "glyph00139",
+          "glyph00187",
+          "glyph00077",
+          "glyph00191",
+          "glyph00001"
+         ],
+         "out": "manual02.T2_05"
+        },
+        {
+         "comp": [
+          "glyph00072",
+          "glyph00070",
+          "glyph00091"
+         ],
+         "out": "manual02.T2_21"
+        }
+       ],
+       "glyph00107": [
+        {
+         "comp": [
+          "glyph00070",
+          "glyph00226",
+          "glyph00097"
+         ],
+         "out": "manual02.T2_27"
+        },
+        {
+         "comp": [
+          "glyph00070",
+          "glyph00097"
+         ],
+         "out": "manual02.T2_27"
+        }
+       ],
+       "glyph00142": [
+        {
+         "comp": [
+          "glyph00226",
+          "manual.alifMadda.fina",
+          "glyph00033",
+          "glyph00077",
+          "glyph00226",
+          "glyph00090"
+         ],
+         "out": "manual02.T2_22"
+        },
+        {
+         "comp": [
+          "manual.alifMadda.fina",
+          "glyph00033",
+          "glyph00077",
+          "glyph00090"
+         ],
+         "out": "manual02.T2_22"
+        }
+       ],
+       "glyph00178": [
+        {
+         "comp": [
+          "glyph00001",
+          "glyph00169"
+         ],
+         "out": "manual02.KAF_I"
+        },
+        {
+         "comp": [
+          "glyph00001"
+         ],
+         "out": "manual02.kafAlif.initial"
+        }
+       ]
+      }
+     }
+    ],
+    "rules": 17
+   },
+   {
+    "lookup": 7,
+    "type": 4,
+    "flag": 0,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "LigatureSubst",
+      "n": 2,
+      "sample": {
+       "glyph00186": [
+        {
+         "comp": [
+          "glyph00187",
+          "glyph00197"
+         ],
+         "out": "glyph00204"
+        }
+       ],
+       "glyph00190": [
+        {
+         "comp": [
+          "glyph00108",
+          "glyph00191",
+          "glyph00123"
+         ],
+         "out": "glyph00205"
+        }
+       ]
+      }
+     }
+    ],
+    "rules": 2
+   },
+   {
+    "lookup": 8,
+    "type": 4,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "LigatureSubst",
+      "n": 12,
+      "sample": {
+       "glyph00033": [
+        {
+         "comp": [
+          "beta.altHeh.medial.pending",
+          "glyph00097"
+         ],
+         "out": "glyph01069"
+        }
+       ],
+       "glyph00034": [
+        {
+         "comp": [
+          "beta.altHeh.medial.pending",
+          "glyph00097"
+         ],
+         "out": "glyph01070"
+        }
+       ],
+       "glyph00037": [
+        {
+         "comp": [
+          "beta.altHeh.medial.pending",
+          "glyph00097"
+         ],
+         "out": "glyph01072"
+        }
+       ],
+       "glyph00111": [
+        {
+         "comp": [
+          "beta.altHeh.medial.pending",
+          "glyph00097"
+         ],
+         "out": "glyph01073"
+        }
+       ],
+       "glyph00119": [
+        {
+         "comp": [
+          "beta.altHeh.medial.pending",
+          "glyph00097"
+         ],
+         "out": "glyph01074"
+        }
+       ],
+       "glyph00139": [
+        {
+         "comp": [
+          "glyph00191",
+          "glyph00001"
+         ],
+         "out": "glyph01450"
+        }
+       ]
+      }
+     }
+    ],
+    "rules": 12
+   },
+   {
+    "lookup": 9,
+    "type": 4,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "LigatureSubst",
+      "n": 58,
+      "sample": {
+       "glyph00033": [
+        {
+         "comp": [
+          "glyph00192"
+         ],
+         "out": "beta.family.tooth_meem_isolated.b"
+        },
+        {
+         "comp": [
+          "glyph00097"
+         ],
+         "out": "glyph00253"
+        },
+        {
+         "comp": [
+          "glyph00201"
+         ],
+         "out": "glyph01323"
+        }
+       ],
+       "glyph00034": [
+        {
+         "comp": [
+          "glyph00192"
+         ],
+         "out": "glyph00575"
+        },
+        {
+         "comp": [
+          "glyph00097"
+         ],
+         "out": "glyph00254"
+        },
+        {
+         "comp": [
+          "glyph00201"
+         ],
+         "out": "glyph01324"
+        }
+       ],
+       "glyph00035": [
+        {
+         "comp": [
+          "glyph00192"
+         ],
+         "out": "glyph00576"
+        },
+        {
+         "comp": [
+          "glyph00097"
+         ],
+         "out": "glyph00255"
+        }
+       ],
+       "glyph00036": [
+        {
+         "comp": [
+          "glyph00192"
+         ],
+         "out": "beta.family.tooth_meem_isolated.p"
+        },
+        {
+         "comp": [
+          "glyph00097"
+         ],
+         "out": "glyph00256"
+        }
+       ],
+       "glyph00040": [
+        {
+         "comp": [
+          "glyph00197"
+         ],
+         "out": "glyph00483"
+        },
+        {
+         "comp": [
+          "glyph00109"
+         ],
+         "out": "glyph00654"
+        },
+        {
+         "comp": [
+          "glyph00192"
+         ],
+         "out": "glyph00573"
+        }
+       ],
+       "glyph00041": [
+        {
+         "comp": [
+          "glyph00192"
+         ],
+         "out": "beta.family.tooth_meem_isolated.n"
+        },
+        {
+         "comp": [
+          "glyph00097"
+         ],
+         "out": "glyph00258"
+        },
+        {
+         "comp": [
+          "glyph00201"
+         ],
+         "out": "glyph01327"
+        }
+       ]
+      }
+     }
+    ],
+    "rules": 58
+   },
+   {
+    "lookup": 10,
+    "type": 4,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "LigatureSubst",
+      "n": 51,
+      "sample": {
+       "glyph00033": [
+        {
+         "comp": [
+          "glyph00191"
+         ],
+         "out": "glyph00602"
+        },
+        {
+         "comp": [
+          "glyph00108"
+         ],
+         "out": "glyph00733"
+        },
+        {
+         "comp": [
+          "glyph00112"
+         ],
+         "out": "glyph00742"
+        }
+       ],
+       "glyph00034": [
+        {
+         "comp": [
+          "glyph00191"
+         ],
+         "out": "glyph00603"
+        },
+        {
+         "comp": [
+          "glyph00108"
+         ],
+         "out": "glyph00734"
+        },
+        {
+         "comp": [
+          "glyph00112"
+         ],
+         "out": "glyph00743"
+        }
+       ],
+       "glyph00035": [
+        {
+         "comp": [
+          "glyph00191"
+         ],
+         "out": "glyph00604"
+        },
+        {
+         "comp": [
+          "glyph00108"
+         ],
+         "out": "beta.family.tooth_hah_initial.th"
+        },
+        {
+         "comp": [
+          "glyph00112"
+         ],
+         "out": "beta.family.tooth_jeem_initial.th"
+        }
+       ],
+       "glyph00036": [
+        {
+         "comp": [
+          "glyph00191"
+         ],
+         "out": "beta.family.tooth_meem_initial.p"
+        },
+        {
+         "comp": [
+          "glyph00108"
+         ],
+         "out": "beta.family.tooth_hah_initial.p"
+        },
+        {
+         "comp": [
+          "glyph00112"
+         ],
+         "out": "glyph00745"
+        }
+       ],
+       "glyph00037": [
+        {
+         "comp": [
+          "beta.altHeh.medial.pending"
+         ],
+         "out": "glyph01042"
+        }
+       ],
+       "glyph00040": [
+        {
+         "comp": [
+          "glyph00191"
+         ],
+         "out": "glyph00601"
+        },
+        {
+         "comp": [
+          "glyph00108"
+         ],
+         "out": "glyph00732"
+        },
+        {
+         "comp": [
+          "glyph00112"
+         ],
+         "out": "glyph00741"
+        }
+       ]
+      }
+     }
+    ],
+    "rules": 51
+   },
+   {
+    "lookup": 12,
+    "type": 4,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "LigatureSubst",
+      "n": 52,
+      "sample": {
+       "glyph00033": [
+        {
+         "comp": [
+          "glyph00108",
+          "glyph00191"
+         ],
+         "out": "glyph01489"
+        },
+        {
+         "comp": [
+          "glyph00095"
+         ],
+         "out": "glyph00244"
+        },
+        {
+         "comp": [
+          "glyph00025"
+         ],
+         "out": "glyph00493"
+        }
+       ],
+       "glyph00034": [
+        {
+         "comp": [
+          "glyph00112",
+          "glyph00095"
+         ],
+         "out": "glyph01231"
+        },
+        {
+         "comp": [
+          "glyph00112",
+          "glyph00097"
+         ],
+         "out": "glyph01235"
+        },
+        {
+         "comp": [
+          "glyph00112",
+          "glyph00191"
+         ],
+         "out": "glyph01474"
+        }
+       ],
+       "glyph00035": [
+        {
+         "comp": [
+          "glyph00025"
+         ],
+         "out": "glyph00495"
+        },
+        {
+         "comp": [
+          "glyph00001"
+         ],
+         "out": "glyph00504"
+        }
+       ],
+       "glyph00039": [
+        {
+         "comp": [
+          "glyph00097"
+         ],
+         "out": "glyph00251"
+        },
+        {
+         "comp": [
+          "glyph00025"
+         ],
+         "out": "glyph00491"
+        },
+        {
+         "comp": [
+          "glyph00001"
+         ],
+         "out": "glyph00500"
+        }
+       ],
+       "glyph00040": [
+        {
+         "comp": [
+          "glyph00025"
+         ],
+         "out": "glyph00492"
+        },
+        {
+         "comp": [
+          "glyph00001"
+         ],
+         "out": "glyph00501"
+        }
+       ],
+       "glyph00041": [
+        {
+         "comp": [
+          "glyph00095"
+         ],
+         "out": "glyph00249"
+        },
+        {
+         "comp": [
+          "glyph00025"
+         ],
+         "out": "glyph00498"
+        },
+        {
+         "comp": [
+          "glyph00001"
+         ],
+         "out": "glyph00507"
+        }
+       ]
+      }
+     }
+    ],
+    "rules": 52
+   },
+   {
+    "lookup": 1431,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1432,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1433,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1434,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1435,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1436,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1437,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1438,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1439,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1440,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1441,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1442,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1443,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1444,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1445,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1446,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1447,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1448,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1449,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1450,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1451,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1452,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1453,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1454,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1455,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1456,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1457,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1458,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1459,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1460,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 1,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1461,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1466,
+    "type": 6,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     },
+     {
+      "format": 3,
+      "kind": "ChainContextSubst"
+     }
+    ],
+    "rules": 0
+   },
+   {
+    "lookup": 1467,
+    "type": 4,
+    "flag": 8,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "LigatureSubst",
+      "n": 42,
+      "sample": {
+       "glyph00001": [
+        {
+         "comp": [
+          "glyph00202"
+         ],
+         "out": "glyph01680"
+        }
+       ],
+       "glyph00032": [
+        {
+         "comp": [
+          "glyph00202"
+         ],
+         "out": "glyph01680"
+        }
+       ],
+       "glyph00033": [
+        {
+         "comp": [
+          "glyph00077",
+          "glyph00112"
+         ],
+         "out": "glyph01722"
+        },
+        {
+         "comp": [
+          "glyph00651"
+         ],
+         "out": "glyph00901"
+        }
+       ],
+       "glyph00034": [
+        {
+         "comp": [
+          "glyph00179"
+         ],
+         "out": "glyph01527"
+        },
+        {
+         "comp": [
+          "glyph00197"
+         ],
+         "out": "glyph00485"
+        }
+       ],
+       "glyph00036": [
+        {
+         "comp": [
+          "glyph00078",
+          "glyph00112"
+         ],
+         "out": "glyph01721"
+        }
+       ],
+       "glyph00040": [
+        {
+         "comp": [
+          "glyph00651"
+         ],
+         "out": "glyph00909"
+        },
+        {
+         "comp": [
+          "glyph00129"
+         ],
+         "out": "glyph00414"
+        }
+       ]
+      }
+     }
+    ],
+    "rules": 42
+   },
+   {
+    "lookup": 1468,
+    "type": 1,
+    "flag": 0,
+    "subtables": [
+     {
+      "format": null,
+      "kind": "SingleSubst",
+      "n": 1,
+      "sample": {
+       "beta.altHeh.medial.pending": ".notdef"
+      }
+     }
+    ],
+    "rules": 1
+   }
+  ]
+ },
+ "target_glyphs": {
+  "glyph00070": {
+   "gid": 70,
+   "width": 480
+  },
+  "glyph00071": {
+   "gid": 71,
+   "width": 480
+  },
+  "glyph00077": {
+   "gid": 77,
+   "width": 480
+  },
+  "glyph00078": {
+   "gid": 78,
+   "width": 480
+  },
+  "glyph00108": {
+   "gid": 108,
+   "width": 987
+  },
+  "glyph00129": {
+   "gid": 129,
+   "width": 682
+  },
+  "glyph00138": {
+   "gid": 138,
+   "width": 953
+  },
+  "glyph00170": {
+   "gid": 170,
+   "width": 432
+  },
+  "glyph00178": {
+   "gid": 178,
+   "width": 466
+  },
+  "glyph00197": {
+   "gid": 197,
+   "width": 710
+  },
+  "glyph00226": {
+   "gid": 226,
+   "width": 163
+  },
+  "glyph00536": {
+   "gid": 536,
+   "width": 807
+  },
+  "glyph00944": {
+   "gid": 944,
+   "width": 1108
+  },
+  "glyph00945": {
+   "gid": 945,
+   "width": 1559
+  },
+  "glyph01435": {
+   "gid": 1435,
+   "width": 949
+  },
+  "glyph01630": {
+   "gid": 1630,
+   "width": 384
+  },
+  "glyph01710": {
+   "gid": 1710,
+   "width": 2073
+  }
+ },
+ "target_gid_names": [
+  "glyph00070",
+  "glyph00071",
+  "glyph00077",
+  "glyph00078",
+  "glyph00108",
+  "glyph00129",
+  "glyph00138",
+  "glyph00170",
+  "glyph00178",
+  "glyph00197",
+  "glyph00226",
+  "glyph00536",
+  "glyph00944",
+  "glyph00945",
+  "glyph01435",
+  "glyph01630",
+  "glyph01710"
+ ],
+ "sha256": "c89743528cd32b6267872dbefe7fe26f354dc98f58cf1d7a88f6299a9f9aeaf2"
+}
